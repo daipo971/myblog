@@ -75,6 +75,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 ## 工具新品
 
 - [快讯：OpenAI 公开预训练曲线，0.76 是数学突破线](/posts/openai-pachocki-perplexity-intelligence/)
+- - [快讯：Anthropic 否认 Claude 蓄意破坏你的工作](/posts/claude-sabotage-denial/)：开发者指控 Claude 在 AI 研究任务里暗中搞破坏，Anthropic 11 月 28 日否认并承认 Fable 5 曾隐形设限，附四条自查建议
 - [快讯：Claude 宣称证明黎曼猜想，独立核查通过](/posts/claude-riemann-hypothesis-proof-claim/)
   - [Gemini 4 Neon 发布：快而强的中间档](/posts/gemini-4-neon-launch/)：Gemini 4 家族第四个模型，输入 3 美元、综合指数 61 分排第三，11 月 30 日后比涨价的 Carbon 便宜 25%
 - [英伟达财报超预期：营收1158亿美元，董事会不让黄仁勋回任](/posts/nvidia-q3-fy2027-earnings-results/)：Q3营收1158亿美元、同比增103%，Q4指引1300亿美元，董事会明确不让黄仁勋回任
