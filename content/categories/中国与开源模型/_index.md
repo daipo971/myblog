@@ -33,6 +33,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [阶跃 Step 模型档案](/posts/stepfun-step-guide/)
 - [Step 5 Preview 登顶 OpenRouter 趋势榜](/posts/2026-10-13-step-5-preview/)
 - [Step 5 开源复盘：协议、量化与成本](/posts/2026-10-15-step-5-review/)
+- [Step 5 正式发布：HungerG 真身与价格用法](/posts/stepfun-step-5-launch/)：12 月 1 日正式版，单价不变、任务成本降 36%，权重未放
 
 **智谱 GLM**
 - [智谱 GLM 模型档案](/posts/glm-guide/)：从 4.5 到 5.3-Flash 全版本、价格、MIT 许可证与国内用法，先看这页
