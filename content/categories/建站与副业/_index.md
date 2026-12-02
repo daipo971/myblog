@@ -18,7 +18,7 @@ description: "零成本搭建个人网站、选 VPS、用 Cloudflare 托管、�
 
 - [SEO 优化指南](/posts/seo-optimization-guide/) · [关键词研究](/posts/keyword-research-2026/) · [内链建设策略](/posts/internal-linking-strategy/) · [SEO 监控](/posts/seo-monitoring-guide/)
 - [网站推广全链路指南](/posts/website-promotion-strategy-2026/) · [AI 内容营销策略](/posts/ai-content-strategy-2026/)
-- [推特自动化运营](/posts/twitter-automation-ai-2026/) · [用 AI 做 YouTube](/posts/ai-youtube-content-creation-2026/)
+- [用 AI 做 YouTube](/posts/ai-youtube-content-creation-2026/)
 
 ## 第三步：变现与副业
 
