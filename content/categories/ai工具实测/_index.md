@@ -41,6 +41,7 @@ description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评�
 - [Simular Box 教程：给 AI 配一台免费云电脑](/posts/simular-box-guide/)：Beta 免费期的云端 Linux 电脑，MCP 接入 Claude、ChatGPT、Claude Code，AI 自己开浏览器、点鼠标、跑命令
 - [Muse 怎么远程控制 Windows 电脑？实测全流程](/posts/muse-windows-mcp-control/)：不租云电脑，让云端 AI 操作自己的 Windows——Agentic Windows MCP 52 个工具走 Tailscale 私有网络，冷启动实测通过，附 8 步安装与 5 个坑
 - [ChatGPT dot 开放 Plus：怎么用、国内能用吗](/posts/chatgpt-dots-plus-rollout/)：常驻智能体从 Pro 下放到 Plus，代结账、Slack 与车载入口、活动视图全解析，附国内用户门槛
+- [Telegram 新闻流来了：Dictator 语音助理发布](/posts/telegram-dictator-news-feed/)：杜罗夫迪拜发布会全拆解，新闻流、Mac 语音助理、免费 Serverless 云与提速，附发布会视频与国内门槛
 - [Gemini Decisions API 实测：判题不生成文字，一次问 6 道题只花 448 个 token](/posts/gemini-decisions-api-hands-on/)：真实 Key 实测，是非、单选、打分全对，答不出的题不拒答只给低置信度，打分是 0–4 加权平均
 
 ## GitHub 开源项目精选
