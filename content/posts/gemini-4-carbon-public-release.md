@@ -15,7 +15,7 @@ showtoc: true
 
 ## 跟 10 月 28 日那次有什麼不同
 
-Carbon 其實不是今天才問世。Google 在 10 月 28 日就發布了它，但當時只開放給 Fairwind 計畫裡的一小群網路安全防禦者，拿來找漏洞、打補丁，一般人碰不到。當時本站也寫過一篇快訊，講它強在哪、為什麼先給防禦者用（見[谷歌 Gemini 4 Carbon 發布：專攻網路安全](/posts/gemini-4-carbon-launch/)）。
+Carbon 其實不是今天才問世。Google 在 10 月 28 日就發布了它，但當時只開放給 Fairwind 計畫裡的一小群網路安全防禦者，拿來找漏洞、打補丁，一般人碰不到。當時本站也寫過一篇快訊，講它強在哪、為什麼先給防禦者用（見谷歌 Gemini 4 Carbon 發布：專攻網路安全）。
 
 11 月 10 日這次是**全面開放**：從受限預覽變成正式上線的產品，開發者、企業、一般消費者和科研人員都有各自的入口。這才是大多數人真正能開始用 Carbon 的時間點。
 
@@ -84,7 +84,7 @@ API 價格和 Argon 的入門價相同：
 ## 相關閱讀
 
 - [AI前沿动态](/categories/ai前沿动态/)：本分類全部文章。
-- [谷歌 Gemini 4 Carbon 發布：專攻網路安全](/posts/gemini-4-carbon-launch/)：10 月 28 日首發快訊，講 Carbon 的安全基準成績與 Fairwind 計畫。
+- 谷歌 Gemini 4 Carbon 發布：專攻網路安全：10 月 28 日首發快訊，講 Carbon 的安全基準成績與 Fairwind 計畫。
 - [Claude Fable 5.2 發布：更快、更便宜](/posts/claude-fable-mythos-5-2-launch/)：前一天發布的對手，綜合榜上剛反超 Carbon。
 - [Gemini Omni 1.2 發布：15 秒影片，降價 30%](/posts/gemini-omni-1-2-flash-launch/)：Google 另一條 Gemini 產品線的最新動態。
 - [ChatGPT、Claude、Gemini 國內開通總綱](/posts/chatgpt-claude-gemini-china-access-guide/)：國內使用者開通海外 AI 服務的總整理。
