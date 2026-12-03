@@ -94,7 +94,7 @@ API 用户要自己补上 Codex 那层缓解。在 developer 提示里加三条�
 
 GPT-6.2 的三句话版本：降价是真的，能力涨了也是真的，风险评级也是真的。Astra 适合"难任务、有人盯着、自己加核查"的组合，Sol 适合"日常任务、成本敏感、先试再扩"的组合。等独立基准更多、API 侧的漏报缓解补上之后，再谈把主力工作流迁过去。
 
-相关阅读：上一代旗舰的发布背景见 [GPT-6.1 Terra 上线解读](/posts/2026-10-27-gpt-6-1-terra-launch/)；同样"先实测再写文"的思路见 [Gemini Decisions API 实测](/posts/gemini-decisions-api-hands-on/)；价格与基准口径冲突的对照案例见 [Qwen4-Max 上线解读](/posts/qwen4-max-launch/)；Fable 5.2 在日常开发工作流里的位置见 [Claude 开发者工作流与 API 最佳实践](/posts/2026-claude-developer-workflow-and-api-best-practices/)。
+相关阅读：上一代旗舰的发布背景见 [GPT-6.1 Terra 上线解读](/posts/chatgpt-guide/)；同样"先实测再写文"的思路见 [Gemini Decisions API 实测](/posts/gemini-decisions-api-hands-on/)；价格与基准口径冲突的对照案例见 [Qwen4-Max 上线解读](/posts/qwen4-max-launch/)；Fable 5.2 在日常开发工作流里的位置见 [Claude 开发者工作流与 API 最佳实践](/posts/2026-claude-developer-workflow-and-api-best-practices/)。
 
 ## 参考来源
 
