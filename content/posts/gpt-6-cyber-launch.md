@@ -84,7 +84,7 @@ OpenAI 这次把门槛设得很高，有意不让它流向普通用户：
 
 一个容易误读的点是：通用旗舰的网络安全能力其实已经到顶了。OpenAI 11 月 17 日发布的 GPT-6.2 Astra 与 Sol，按其自家框架同样达到网络安全「Critical」阈值（本站已有详解：[GPT-6.2 发布：Astra 更强，Sol 更省](/posts/gpt-6-2-astra-sol-launch/)）。AISI 12 月初公布的独立评测更直观：在关闭网络安全防护的条件下，GPT-6.2 Astra 与 GPT-6 Astra 在其最难靶场 Zero Energy 上完成了全部有效运行（分别为 12/12 与 11/11），GPT-5.6 Sol 则一次未成；AISI 认为结果支持 OpenAI 的 Critical 定级。换句话说，专用模型相对通用旗舰的优势，不再是「只有它会」，而是三件事：对授权工作更少误拦、在授权边界内更守规矩（蜜罐测试 99.93% 起）、以及围绕审计与补丁的工作流配套。选型时如果你的需求只是日常代码审查与漏洞分诊，通用旗舰加 Daybreak Blue 可能已经够用；只有需要深度授权测试的团队，才真正需要 Red 通道里的专用模型。
 
-横向看其他厂商：谷歌 10 月底发布的 Gemini 4 Carbon 同样主攻网络安全，官方自报 SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0%（本站报道：[谷歌 Gemini 4 Carbon 发布：专攻网络安全](/posts/gemini-4-carbon-launch/)）。单看 ExploitGym，Carbon 的 54.8% 高于 GPT-6 Cyber 的 48.5%，但两家的测试条件不同——Carbon 的安全基准是在无护栏条件下测的，GPT-6 Cyber 的数字则来自其受控部署语境，且双方的基准版本与任务集未必一致。**跨厂商比单项分数没有意义**，更该比的是：开放给谁、防护怎么配、有没有真实修复战绩。微软 11 月同日发布的 MAI Cyber 2 Flash、Anthropic 的 Mythos 系列也都在这条赛道上，竞争焦点正从「谁跑分高」转向「谁能把能力安全地交到防御方手里」。普通企业想系统了解 AI 安全工具的选型框架，可参考本站的[2026 年 AI 安全工具完全指南](/posts/ai-security-tools-2026/)。
+横向看其他厂商：谷歌 10 月底发布的 Gemini 4 Carbon 同样主攻网络安全，官方自报 SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0%（本站报道：[谷歌 Gemini 4 Carbon 发布：专攻网络安全](/posts/gemini-4-carbon-public-release/)）。单看 ExploitGym，Carbon 的 54.8% 高于 GPT-6 Cyber 的 48.5%，但两家的测试条件不同——Carbon 的安全基准是在无护栏条件下测的，GPT-6 Cyber 的数字则来自其受控部署语境，且双方的基准版本与任务集未必一致。**跨厂商比单项分数没有意义**，更该比的是：开放给谁、防护怎么配、有没有真实修复战绩。微软 11 月同日发布的 MAI Cyber 2 Flash、Anthropic 的 Mythos 系列也都在这条赛道上，竞争焦点正从「谁跑分高」转向「谁能把能力安全地交到防御方手里」。普通企业想系统了解 AI 安全工具的选型框架，可参考本站的[2026 年 AI 安全工具完全指南](/posts/ai-security-tools-2026/)。
 
 ## 风险与坑：双用途、评测局限、别误读跑分
 
@@ -135,7 +135,7 @@ OpenAI 的说法是 Mozilla 已发布其中许多漏洞的修复，本文核对�
 
 ## 相关阅读
 
-- [谷歌 Gemini 4 Carbon 发布：专攻网络安全](/posts/gemini-4-carbon-launch/)：另一条安全专用模型路线，与本文对照看。
+- [谷歌 Gemini 4 Carbon 发布：专攻网络安全](/posts/gemini-4-carbon-public-release/)：另一条安全专用模型路线，与本文对照看。
 - [GPT-6.2 发布：Astra 更强，Sol 更省](/posts/gpt-6-2-astra-sol-launch/)：同代通用旗舰的定位、价格与安全评级。
 - [2026 年 AI 安全工具完全指南：从数据保护到模型安全](/posts/ai-security-tools-2026/)：企业选 AI 安全工具的框架与清单。
 
