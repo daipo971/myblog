@@ -150,7 +150,7 @@ DeepSeek 近期的主力版本（包括 V4.1-Flash）在 Hugging Face 和魔搭�
 
 ## 相关报道
 
-- [DeepSeek-V4.1-Flash 来了：更快更便宜，MIT 开源随便用，附国内使用指南](/posts/2026-10-18-deepseek-v41-flash/)（2026-10-18）
+- DeepSeek-V4.1-Flash 来了：更快更便宜，MIT 开源随便用，附国内使用指南（2026-10-18）
 
 ## 相关阅读
 
