@@ -5,7 +5,7 @@ lastmod: 2026-11-24T21:00:00+08:00
 draft: false
 categories: ["AI Tools Hands-On"]
 tags: ["Guide", "AI Office", "Weekly Report", "Kimi"]
-description: "The full AI weekly-report workflow: conclusion first, details second. Five steps from a pile of notes to a report you can submit, with three copy-paste prompt templates, three scenario playbooks, and four pitfalls to avoid."
+description: "The full AI weekly-report workflow: conclusion first, details second. Five steps from scattered notes to a submittable report, with prompts and pitfalls."
 summary: "A weekly report is hard because of the sorting, not the writing: AI turns scattered notes into structure and casual wording into report language. You supply the facts and check the numbers. Five steps and three templates — follow them and you can submit."
 showtoc: true
 ---

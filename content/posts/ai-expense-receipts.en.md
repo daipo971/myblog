@@ -5,7 +5,7 @@ lastmod: 2026-12-02T08:15:00+08:00
 draft: false
 categories: ["AI Tools Hands-On"]
 tags: ["Guide", "AI Office", "ChatGPT", "Kimi"]
-description: "Stop copying invoices by hand at month-end: photograph or upload your e-invoices, let AI extract the date, seller, and amount into a summary table, and keep only two jobs for yourself — checking the numbers and verifying authenticity. Five steps, three copy-paste prompt templates, three scenario playbooks."
+description: "Stop copying invoices by hand: photograph e-invoices, let AI extract date, seller and amount into a summary table. Five steps, three copy-paste prompts."
 summary: "The slow part of expense claims is not spending the money; it is copying a pile of invoices one by one at month-end. AI can take the middle two jobs — reading the fields off each invoice and arranging them into a summary table. It cannot take the last two: checking that no amount was misread, and verifying that each invoice is genuine. This guide covers that division of labour in five steps, using only the chat AI you already have plus Excel."
 showtoc: true
 ---

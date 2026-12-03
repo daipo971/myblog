@@ -5,7 +5,7 @@ lastmod: 2026-11-26T21:00:00+08:00
 draft: false
 categories: ["AI Tools Hands-On"]
 tags: ["Guide", "AI Office", "ChatGPT", "Kimi"]
-description: "You do not need to memorise functions to manage spreadsheets: hand your Excel file to ChatGPT, Kimi, or Copilot and let AI write the formulas, clean the data, and draw the charts — with three copy-paste prompt templates and a checking list."
+description: "No need to memorise functions: hand your spreadsheet to ChatGPT, Kimi or Copilot and let AI write formulas, clean data and draw charts. Templates included."
 summary: "Excel is hard not because of the clicking, but because formulas are hard to remember, dirty data is hard to clean, and charts take forever to adjust. AI writes the formulas, cleans the data, and draws the charts; you state the rules and check the results. Three routes and three templates — follow them and you can submit the sheet."
 showtoc: true
 ---

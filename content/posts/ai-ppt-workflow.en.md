@@ -5,7 +5,7 @@ lastmod: 2026-11-24T09:44:00+08:00
 draft: false
 categories: ["AI Tools Hands-On"]
 tags: ["Guide", "AI Office", "Gamma", "Kimi"]
-description: "AI slides fail on order, not tools: conclusion first, outline second, design last. Five steps, a copy-paste outline prompt, three scenario playbooks, and four pitfalls to avoid."
+description: "AI slides fail on order, not tools: conclusion first, outline second, design last. Five steps, an outline prompt, three playbooks, four pitfalls."
 summary: "The right order for AI slides is content, outline, then design — not the other way around. This guide walks through five steps: a one-sentence conclusion, an AI-drafted outline, the right tool per scenario, slide-by-slide polish, and an export check."
 showtoc: true
 ---

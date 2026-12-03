@@ -102,12 +102,12 @@
 {{ range .AlternativeOutputFormats -}}
 <link rel="{{ .Rel }}" type="{{ .MediaType.Type | html }}" href="{{ .Permalink | safeURL }}" title="{{ .Name }}">
 {{ end -}}
-{{- /* 站点覆盖：hreflang 只在有译文时输出，并补 x-default（指向英文版，面向非中文用户） */}}
+{{- /* 站点覆盖：hreflang 只在有译文时输出，并补 x-default（指向中文版，默认语言） */}}
 {{- if .IsTranslated }}
 {{- range .AllTranslations }}
 <link rel="alternate" hreflang="{{ .Language.Params.hreflang | default .Lang }}" href="{{ .Permalink }}">
 {{- end }}
-{{- $xdefault := index (where .AllTranslations "Lang" "en") 0 | default . }}
+{{- $xdefault := index (where .AllTranslations "Lang" "zh-cn") 0 | default . }}
 <link rel="alternate" hreflang="x-default" href="{{ $xdefault.Permalink }}">
 {{- end }}
 
