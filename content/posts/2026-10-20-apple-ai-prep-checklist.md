@@ -110,6 +110,6 @@ tags: ["指南", "AI硬件", "Apple Intelligence"]
 ## 相关阅读
 
 - 国行 iPhone 终于有 AI 了：12 月 iOS 27.3，阿里百度双引擎，首批只有 4 个功能
-- [库克亲口确认：国行 AI 本月先上测试版，实时翻译也在首批](/posts/2026-10-15-cook-china-ai-beta/)
+- 库克亲口确认：国行 AI 本月先上测试版，实时翻译也在首批
 - [人类首次与“流氓 AI 舰队”对话：腾讯云神秘 Agent 狂爬高德，被封后自己学会绕路](/posts/2026-10-15-chinese-agent-fleet/)
 - 更多「AI前沿动态」文章：[/categories/ai前沿动态/](/categories/ai前沿动态/)
