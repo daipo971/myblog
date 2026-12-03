@@ -346,7 +346,7 @@ MODEL = "deepseek-chat"
 - **想让工具无限扩展**：去了解 MCP——给工具定的统一接口标准，相当于工具界的 USB。理解了本文的「说明书」，MCP 一看就懂。
 - **想让它定时自动干活**（每天早上汇总新闻、定时查价）：把 Agent 接到调度工具上，站内这篇 [用 n8n 搭建 AI 自动化工作流](/posts/ai-agent-workflow-guide-2026/) 是现成路线。
 - **不想花 API 钱**：把模型换成本地运行的开源模型，接口同样兼容，见 [本地大模型部署指南](/posts/ai-local-llm-guide-2026/)。
-- **想在手机上遥控电脑里的 Agent**：这是今年刚出的新玩法，见 [Hermes Agent 手机版公测](/posts/hermes-agent-mobile-beta/)。
+- **想在手机上遥控电脑里的 Agent**：这是今年刚出的新玩法，见 Hermes Agent 手机版公测。
 
 ## 最后，给它加一件你自己的工具
 

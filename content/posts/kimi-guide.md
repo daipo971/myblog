@@ -97,7 +97,7 @@ K3.1 Pro 不是从零训练的新模型，而是在 K3 底座上做了大规模�
 ## 和其他国产模型怎么选
 
 - 要效果、写代码、处理长文档、跑 Agent：选 Kimi K3.1 Pro。
-- 要便宜、要快、高频调用：看 [MiniMax M3.1 Flash](/posts/minimax-guide/) 或 [DeepSeek V4.1 Flash](/posts/2026-10-18-deepseek-v41-flash/)。
+- 要便宜、要快、高频调用：看 [MiniMax M3.1 Flash](/posts/minimax-guide/) 或 [DeepSeek V4.1 Flash](/posts/deepseek-complete-guide-2026/)。
 - 要长周期 Agent 任务的性价比：看 [阶跃 Step 5](/posts/stepfun-step-guide/)。
 
 ## 常见问题

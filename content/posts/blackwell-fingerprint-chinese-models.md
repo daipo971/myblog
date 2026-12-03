@@ -46,7 +46,7 @@ Blackwell 芯片出口到中国需要美国许可证，报告称目前没有公�
 
 报告也列出了反例：阿里巴巴（Qwen）、智谱（GLM）、腾讯、小米、阶跃的最新模型仍读作 Hopper。DeepSeek 最新的 V4.1-Flash 里也没有发现指纹。也就是说，报告描述的是部分实验室、部分时间段的变化，不是整个中国 AI 行业的普遍情况。
 
-相关阅读：[DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)、[Kimi K3.1 Pro 普通人上手指南](/posts/2026-10-27-kimi-k3-1-pro-guide/)、[MiniMax 模型档案](/posts/minimax-guide/)、[DeepSeek-V4.1-Flash 发布与国内使用指南](/posts/2026-10-18-deepseek-v41-flash/)。更多国产模型文章见[中国与开源模型](/categories/中国与开源模型/)栏目。
+相关阅读：[DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)、[Kimi K3.1 Pro 普通人上手指南](/posts/2026-10-27-kimi-k3-1-pro-guide/)、[MiniMax 模型档案](/posts/minimax-guide/)、[DeepSeek-V4.1-Flash 发布与国内使用指南](/posts/deepseek-complete-guide-2026/)。更多国产模型文章见[中国与开源模型](/categories/中国与开源模型/)栏目。
 
 ## 各方回应
 

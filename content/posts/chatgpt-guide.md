@@ -42,7 +42,7 @@ OpenAI 的模型名字在 2026 年換過兩代，舊文章裡的型號未必還�
 | 2026-09-29 | GPT-6.1 Sol | Sol 的升級版，推理能力再提升 | — |
 | 2026-10-07 | GPT-6 進聊天框 | GPT-6 成為付費方案聊天預設，免費與 Go 隨後跟進 | — |
 | 2026-10-14 | GPT-5.5 退役 | 退出 ChatGPT 與 Codex | — |
-| 2026-10-26 | GPT-6.1 Terra | 便宜快速檔，只在 Work 與 Codex，不在聊天框 | [GPT-6.1 Terra 發布](/posts/2026-10-27-gpt-6-1-terra-launch/) |
+| 2026-10-26 | GPT-6.1 Terra | 便宜快速檔，只在 Work 與 Codex，不在聊天框 | GPT-6.1 Terra 發布 |
 | 2026-11-05 | GPT-6 Cyber | 網路安全專用模型，只開放給審核通過的安全團隊 | [GPT-6 Cyber 發布](/posts/gpt-6-cyber-launch/) |
 
 ## 現在聊天框裡是哪個模型
@@ -141,7 +141,7 @@ ChatGPT 不只是一個聊天框。以下是 2026 年 11 月各方案共有的�
 
 **GPT-6.1 Terra 為什麼在聊天框選不到？**
 
-因為它只在 Work 與 Codex 提供，不在普通對話裡。這是官方的產品劃分，不是帳號問題。它的定位是高頻 agent 任務的便宜快速模型，詳見本站 [GPT-6.1 Terra 發布](/posts/2026-10-27-gpt-6-1-terra-launch/)。
+因為它只在 Work 與 Codex 提供，不在普通對話裡。這是官方的產品劃分，不是帳號問題。它的定位是高頻 agent 任務的便宜快速模型，詳見本站 GPT-6.1 Terra 發布。
 
 **GPT-6 Cyber 是給普通用戶的嗎？**
 
@@ -173,6 +173,6 @@ ChatGPT 不只是一個聊天框。以下是 2026 年 11 月各方案共有的�
 - [ChatGPT、Claude、Gemini 國內怎麼開通：帳號、支付、網路、防封四關總綱](/posts/chatgpt-claude-gemini-china-access-guide/)
 - [ChatGPT vs Claude vs Cursor 深度對比](/posts/chatgpt-vs-claude-vs-cursor-guide/)
 - [Claude 入門完整指南](/posts/claude-guide/)
-- [GPT-6.1 Terra 發布：不拼最強，拼每幹一件事花多少錢](/posts/2026-10-27-gpt-6-1-terra-launch/)
+- GPT-6.1 Terra 發布：不拼最強，拼每幹一件事花多少錢
 - [OpenAI GPT-6 Cyber 發布：專攻網路安全](/posts/gpt-6-cyber-launch/)
 - [AI工具實測](/categories/ai工具实测/)

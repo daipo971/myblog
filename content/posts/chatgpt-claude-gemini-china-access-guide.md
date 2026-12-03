@@ -81,7 +81,7 @@ showtoc: true
 - [国内用户连接 Muse 完全指南](/posts/2026-10-21-muse-china-user-guide/)
 - [Muse 大面积封号始末与申诉](/posts/2026-10-15-muse-ban-wave/)
 
-遇到功能异常时，先别急着判断是被封了。例如 ChatGPT 网页端出现过大面积「Model not found」，原因在服务端：[原因和三种解法](/posts/2026-10-16-chatgpt-model-not-found/)。
+遇到功能异常时，先别急着判断是被封了。例如 ChatGPT 网页端出现过大面积「Model not found」，原因在服务端：[原因和三种解法](/posts/chatgpt-guide/)。
 
 ## 三家分别怎么开：路线建议
 

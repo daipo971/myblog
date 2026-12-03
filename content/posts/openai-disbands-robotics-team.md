@@ -72,6 +72,6 @@ showtoc: true
 ## 相关阅读
 
 - [OpenAI GPT-6 Cyber 发布：专攻网络安全](/posts/gpt-6-cyber-launch/)：OpenAI 11 月初发布的安全向模型。
-- [智元 GO-3 Preview：具身基座模型年底开源](/posts/agibot-go-3-preview-launch/)：国内具身智能的最新进展。
-- [OpenAI 又发新模型 GPT-6.1 Terra：不拼最强，拼每干一件事花多少钱](/posts/2026-10-27-gpt-6-1-terra-launch/)：OpenAI 上一款模型发布。
+- 智元 GO-3 Preview：具身基座模型年底开源：国内具身智能的最新进展。
+- [OpenAI 又发新模型 GPT-6.1 Terra：不拼最强，拼每干一件事花多少钱](/posts/chatgpt-guide/)：OpenAI 上一款模型发布。
 - 更多工具实测见 [AI工具实测](/categories/ai工具实测/)。

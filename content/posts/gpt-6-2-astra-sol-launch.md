@@ -122,7 +122,7 @@ API 用户值得：单价降 20%，任务成本降 36%，分数还涨了 5 分�
 - [Claude Code 与 Codex CLI](/posts/claude-code-codex-cli-2026/)：两大编程 Agent 怎么选，GPT-6.2 上线 Codex 后值得对照着看。
 - [AI 编程工具横向评测](/posts/ai-coding-tools-comparison-2026/)：主流编程工具的价格、限制与适合人群。
 - [AI工具实测](/categories/ai工具实测/)：本站全部工具评测与对比的中心页。
-- [GPT-6.1 Terra 发布](/posts/2026-10-27-gpt-6-1-terra-launch/)：上一代小版本升级的回顾，对照看 GPT-6.2 的变化幅度。
+- [GPT-6.1 Terra 发布](/posts/chatgpt-guide/)：上一代小版本升级的回顾，对照看 GPT-6.2 的变化幅度。
 
 ## 更新记录
 

@@ -130,6 +130,6 @@ v4.0 只有 38.5（Opus 5 是 53.9），DeepSWE 64.6 也低于 Opus 5 和 DeepSe
 - [本地运行大模型教程：Ollama 和 LM Studio 离线用 AI](/posts/ai-local-llm-guide-2026/)：个人电脑上跑开源模型的可行方案与显存算法。
 - [AI模型量化指南：从理论到实践的完整解决方案](/posts/ai-model-quantization-guide/)：W4A4 这类量化怎么做、精度损失多大。
 - [Kimi K3.1 Pro 发布：编程跑分超 GPT-6，11 月 4 日开源全部权重](/posts/2026-10-24-kimi-k3-1-pro-launch/)：另一款国产开源旗舰的权重与跑分对照。
-- [DeepSeek-V4.1-Flash 来了：更快更便宜，MIT 开源随便用，附国内使用指南](/posts/2026-10-18-deepseek-v41-flash/)：基准表里多项高于 LongCat 的对照模型。
-- [MiniMax M3.1 Flash 权重今日放出：许可证已落地，商用门槛比预想低](/posts/2026-10-23-minimax-m3-1-weights/)：国产开源权重放出的另一例，许可证解读可对照。
+- [DeepSeek-V4.1-Flash 来了：更快更便宜，MIT 开源随便用，附国内使用指南](/posts/deepseek-complete-guide-2026/)：基准表里多项高于 LongCat 的对照模型。
+- [MiniMax M3.1 Flash 权重今日放出：许可证已落地，商用门槛比预想低](/posts/minimax-guide/)：国产开源权重放出的另一例，许可证解读可对照。
 - 更多中国与开源模型见 [中国与开源模型](/categories/中国与开源模型/)。

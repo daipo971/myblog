@@ -148,7 +148,7 @@ ChatGPT 免费版的优势是功能全面：图片、文件、语音、联网都
 免费用户可以使用部分 GPTs 和联网搜索，但受额度限制。具体开放范围以当前页面为准。
 
 **国内能用 ChatGPT 免费版吗？**
-需要海外网络环境和账号。如果遇到「Model not found」等报错，可以参考 [ChatGPT 报错解决](/posts/2026-10-16-chatgpt-model-not-found/)。
+需要海外网络环境和账号。如果遇到「Model not found」等报错，可以参考 [ChatGPT 报错解决](/posts/chatgpt-guide/)。
 
 ## 更新记录
 

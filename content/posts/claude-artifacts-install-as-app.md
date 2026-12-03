@@ -123,4 +123,4 @@ macOS 把应用移到废纸篓，Windows 移除它的快捷方式。带菜单栏
 - [Anthropic Claude 入门完整指南（2026版）](/posts/claude-guide/)
 - [Claude Code 完全指南：安装、定价与高效用法](/posts/claude-code-guide/)
 - [2026年AI效率工作流搭建指南：把ChatGPT+Claude+Cursor串起来用才叫效率翻倍](/posts/ai-workflow-guide-2026/)
-- [Claude 上线 Sheets 和 Whiteboards](/posts/claude-sheets-whiteboards-launch/)
+- [Claude 上线 Sheets 和 Whiteboards](/posts/claude-guide/)

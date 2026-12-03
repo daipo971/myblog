@@ -53,7 +53,7 @@ showtoc: true
 | 输出 | $0.60 |
 | 缓存读取 | $0.015 |
 
-不分时段、不分长度，一口价。对比 [DeepSeek V4.1 Flash](/posts/2026-10-18-deepseek-v41-flash/) 闲时输入 $0.15、高峰 $0.30，MiniMax 在高峰时段更便宜，DeepSeek 的缓存价更低。
+不分时段、不分长度，一口价。对比 [DeepSeek V4.1 Flash](/posts/deepseek-complete-guide-2026/) 闲时输入 $0.15、高峰 $0.30，MiniMax 在高峰时段更便宜，DeepSeek 的缓存价更低。
 
 ## 独立评测与幻觉率
 
@@ -117,8 +117,8 @@ OpenRouter 上线时有 72 小时免费期，已经结束；Vercel 有免费路�
 
 ## 相关报道
 
-- [MiniMax M3.1 Flash 发布：价格只有 DeepSeek 的一半，但有个毛病得先说清](/posts/2026-10-21-minimax-m3-1-flash/)
-- [MiniMax M3.1 Flash 权重放出：许可证已落地，商用门槛比预想低](/posts/2026-10-23-minimax-m3-1-weights/)
+- MiniMax M3.1 Flash 发布：价格只有 DeepSeek 的一半，但有个毛病得先说清
+- MiniMax M3.1 Flash 权重放出：许可证已落地，商用门槛比预想低
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)
 
 ## 更新记录

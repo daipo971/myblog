@@ -101,7 +101,7 @@ tags: ["指南", "AI硬件", "Apple Intelligence"]
 大概率不行。国行 AI 按区域合规上线，需要中国大陆区 Apple ID 和国行机型。美区 ID 的注册和用途见 [美区 Apple ID 注册教程](/posts/2026-10-15-us-apple-id/)，但它解决不了国行 AI 的问题。
 
 **什么时候能用上新版 Siri？**
-目前没有官方时间表。首批测试只包括实时翻译、写作工具和影像清理，新版 Siri 的进展可以关注后续新闻，见 [库克确认国行 AI 测试版](/posts/2026-10-15-cook-china-ai-beta/)。
+目前没有官方时间表。首批测试只包括实时翻译、写作工具和影像清理，新版 Siri 的进展可以关注后续新闻，见 库克确认国行 AI 测试版。
 
 ## 更新记录
 
@@ -109,7 +109,7 @@ tags: ["指南", "AI硬件", "Apple Intelligence"]
 
 ## 相关阅读
 
-- [国行 iPhone 终于有 AI 了：12 月 iOS 27.3，阿里百度双引擎，首批只有 4 个功能](/posts/2026-10-15-apple-intelligence-china/)
-- [库克亲口确认：国行 AI 本月先上测试版，实时翻译也在首批](/posts/2026-10-15-cook-china-ai-beta/)
+- 国行 iPhone 终于有 AI 了：12 月 iOS 27.3，阿里百度双引擎，首批只有 4 个功能
+- 库克亲口确认：国行 AI 本月先上测试版，实时翻译也在首批
 - [人类首次与“流氓 AI 舰队”对话：腾讯云神秘 Agent 狂爬高德，被封后自己学会绕路](/posts/2026-10-15-chinese-agent-fleet/)
 - 更多「AI前沿动态」文章：[/categories/ai前沿动态/](/categories/ai前沿动态/)

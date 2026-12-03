@@ -83,5 +83,5 @@ Large 4 用的是 Mistral 自家的生态开源权重许可证（Mistral Ecosyst
 ## 相关阅读
 
 - [AI前沿动态](/categories/ai前沿动态/)：本分类全部文章。
-- [谷歌 Gemini 4 Carbon 发布：专攻网络安全](/posts/gemini-4-carbon-launch/)
+- [谷歌 Gemini 4 Carbon 发布：专攻网络安全](/posts/gemini-4-carbon-public-release/)
 - [Reflection Beam 模型档案：501B 开源模型的规格、Apache 2.0 许可、跑分与部署门槛](/posts/reflection-beam-guide/)
