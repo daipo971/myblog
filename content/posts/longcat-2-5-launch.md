@@ -42,7 +42,7 @@ showtoc: true
 
 ## 和昨天的两条线正好接上
 
-这两天 Agent 方向的动作很密：昨天 DeepSeek 把内部的超级 Agent 系统开源了（[DeepSeek 开源超级 Agent 原型](/posts/deepseek-superagent-prototype/)），今天美团发布主打长程任务的旗舰模型。一个发「Agent 的组织系统」，一个发「能跑长程任务的模型本体」——Agent 的竞争正在从单点工具，升级到模型和系统一起卷。LongCat-2.5 的权重与定价现已落地，本文上方「怎么用」一节已按 11 月 11 日的最新状态更新。
+这两天 Agent 方向的动作很密：昨天 DeepSeek 把内部的超级 Agent 系统开源了（[DeepSeek 开源超级 Agent 原型](/posts/deepseek-complete-guide-2026/)），今天美团发布主打长程任务的旗舰模型。一个发「Agent 的组织系统」，一个发「能跑长程任务的模型本体」——Agent 的竞争正在从单点工具，升级到模型和系统一起卷。LongCat-2.5 的权重与定价现已落地，本文上方「怎么用」一节已按 11 月 11 日的最新状态更新。
 
 ## 参考来源
 
