@@ -108,7 +108,7 @@ showtoc: true
 ## 相关报道
 
 - [Reflection Beam 解析：501B 参数的「西方 DeepSeek」](/posts/2026-10-08-reflection-beam-jiexi/)
-- [Beam 开源了：美国公司做了个「对标中国」的 501B 模型，Apache 2.0 随便用](/posts/2026-10-18-reflection-beam/)
+- Beam 开源了：美国公司做了个「对标中国」的 501B 模型，Apache 2.0 随便用
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)
 
 ## 更新记录
