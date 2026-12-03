@@ -5,7 +5,7 @@ lastmod: 2026-11-26T16:00:00+08:00
 draft: false
 categories: ["AI Tools Hands-On"]
 tags: ["Guide", "AI Office", "Meeting Notes", "Kimi"]
-description: "The full AI meeting-notes workflow: set the agenda before the meeting, record it, transcribe it, then let AI organise it — with three copy-paste prompt templates and three scenario playbooks."
+description: "The full AI meeting-notes workflow: set the agenda, record, transcribe, then let AI organise it. Three copy-paste prompts and three scenario playbooks."
 summary: "Meeting notes are hard not because of the typing, but because you have to listen, sort out who said what, and settle who is responsible for what — all at once. AI turns the recording into text and the spoken words into structure; you check the names, numbers, and action items. Five steps and three templates, and you can send it to the group."
 showtoc: true
 ---
