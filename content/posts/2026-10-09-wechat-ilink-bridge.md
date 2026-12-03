@@ -463,6 +463,6 @@ python3 bridge.py send --text "链路测试：收发正常"
 ## 相关阅读
 
 - [Gate Card 虚拟卡教程：用 USDT 全球消费，最高 8% 返现](/posts/2026-10-16-gate-card-tutorial/)
-- [ChatGPT 网页端大面积 \"Model not found\"：原因找到了，3 种解法](/posts/2026-10-16-chatgpt-model-not-found/)
+- [ChatGPT 网页端大面积 \"Model not found\"：原因找到了，3 种解法](/posts/chatgpt-guide/)
 - [美区 Apple ID 注册保姆级教程：免信用卡，App Store 入口是关键](/posts/2026-10-15-us-apple-id/)
 - 更多「海外服务通关」文章：[/categories/海外服务通关/](/categories/海外服务通关/)
