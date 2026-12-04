@@ -1,0 +1,10 @@
+{{- $src := .Get "src" -}}
+{{- $poster := .Get "poster" -}}
+{{- $caption := .Get "caption" -}}
+<figure style="margin:1.5rem auto;text-align:center;">
+  <video controls preload="metadata" playsinline{{ with $poster }} poster="{{ . }}"{{ end }} style="width:100%;max-width:420px;border-radius:12px;background:#000;">
+    <source src="{{ $src }}" type="video/mp4">
+    你的浏览器不支持视频播放，可直接打开视频文件观看。
+  </video>
+  {{- with $caption }}<figcaption style="margin-top:.5rem;font-size:.9em;color:#666;">{{ . }}</figcaption>{{ end }}
+</figure>
