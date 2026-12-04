@@ -48,6 +48,7 @@ description: "国内用户开通和使用海外 AI 服务的完整指南：美�
 - [BIS 新规 11 月 19 日生效：新加坡等五国先进芯片须持证](/posts/bis-remote-access-advanced-chips-rule/)：全球数据中心向 D:5 集团企业提供超 1200 万 TPP 算力须许可，新加坡政府称已与美方谈妥推进可信准入
 - [八大科技巨头联署：后量子加密迁移提速，普通人要做什么](/posts/nist-post-quantum-migration-push/)
 - [Muse 成人内容双标争议](/posts/2026-10-27-muse-nsfw-controversy/)
+  -[用 Antigravity 会封谷歌账号吗？谷歌新规说清了](/posts/google-antigravity-terms-update/)
 
 ## 常见故障
 
