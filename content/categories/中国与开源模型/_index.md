@@ -28,6 +28,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [MiniMax 模型档案](/posts/minimax-guide/)
 - [MiniMax M3.1 Flash 发布：价格和短板](/posts/2026-10-21-minimax-m3-1-flash/)
 - [MiniMax M3.1 Flash 权重放出：许可证解读](/posts/2026-10-23-minimax-m3-1-weights/)
+- [MiniMax M4 发布：2.74 万亿参数登陆国产芯片](/posts/minimax-m4-launch/)
 
 **阶跃 Step**
 - [阶跃 Step 模型档案](/posts/stepfun-step-guide/)
