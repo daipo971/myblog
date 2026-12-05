@@ -13,6 +13,7 @@ description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评�
 - [Claude 入门完整指南](/posts/claude-guide/)
 - [ChatGPT 免费版三个月真实体验](/posts/chatgpt-4o-real-experience/)
 - [ChatGPT 高级使用技巧](/posts/chatgpt-advanced-techniques-2026/)
+- [AI幻觉是什么？AI胡说八道时怎么识破](/posts/ai-hallucination/)：AI编引用、编数字、编日期的原因与5步核查法，办公和学习里只用核对过的结论
 
 ## 省钱：免费工具与订阅组合
 
