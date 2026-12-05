@@ -52,6 +52,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [通义千问 Qwen 模型档案](/posts/qwen-guide/)：Qwen3.8 版本、价格、许可证与国内用法，先看这页
 - [Qwen4-Max 预览上线：百万上下文、只开 15 天](/posts/qwen4-max-preview-launch/)：Qwen4 家族首个可用模型，11 月 25 日到期下线
 - [Qwen4-Max 正式上线：2.4 万亿参数按量计费，$1.50/$4.50——但旗舰本身不开源](/posts/qwen4-max-launch/)：11 月 16 日 GA，Work360 任务成本降 62% 是自家口径，基准读数冲突
+- [Qwen4-35B-A3B 开源：本地能跑吗，多少钱](/posts/qwen4-35b-a3b-open-weights/)：12 月 4 日 Qwen4 首款开放权重，Apache 2.0，API $0.06/$0.36，本地 Q4 量化约 35GB
 
 **腾讯混元**
 - [腾讯混元 Hy4 正式版发布：首次带视觉，还能操作电脑](/posts/hunyuan-hy4-launch/)
