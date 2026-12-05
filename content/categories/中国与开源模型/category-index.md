@@ -1,0 +1,83 @@
+---
+title: "中国与开源模型"
+description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等中国与开源大模型的发布解读、价格、许可证和国内上手方法，按模型整理，持续更新。"
+---
+
+这里收录本站所有关于中国大模型和开源模型的文章：新模型发布当天的解读、价格和许可证怎么算、国内怎么用、开源权重怎么本地部署。按模型分组，新文章会持续补进来。
+
+## 先从这里开始
+
+- [DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)：最常用的免费国产模型，从注册到 API 一篇讲完。
+- [本机运行大模型完整指南](/posts/ai-local-llm-guide-2026/)：用 Ollama 和 LM Studio 在自己电脑上跑开源模型。
+- [中国大模型 API 价格表](/posts/china-llm-api-pricing/)：8 家旗舰模型输入输出价、缓存价对照，每月更新。
+
+## 按模型看
+
+**DeepSeek**
+- [DeepSeek 完全指南与版本档案](/posts/deepseek-complete-guide-2026/)
+- [DeepSeek-V4.1-Flash 发布与国内使用指南](/posts/2026-10-18-deepseek-v41-flash/)
+- [六款中国模型被指用禁运芯片](/posts/blackwell-fingerprint-chinese-models/)：前 OpenAI 研究员的权重指纹报告，未证实违法，四家公司未回应
+
+**Kimi（月之暗面）**
+- [Kimi 模型档案](/posts/kimi-guide/)：全版本、价格、开源进度，先看这页
+- [Kimi K3.1 Pro 发布：跑分与开源时间表](/posts/2026-10-24-kimi-k3-1-pro-launch/)
+- [Kimi K3.1 Pro 普通人上手指南](/posts/2026-10-27-kimi-k3-1-pro-guide/)
+- [Kimi K3.1 Pro 权重开源了：本地部署完整教学](/posts/kimi-k3-1-pro-local-deploy/)：权重与授权已公开，8 卡集群 vLLM 部署步骤与硬件账）
+
+**MiniMax**
+- [MiniMax 模型档案](/posts/minimax-guide/)
+- [MiniMax M3.1 Flash 发布：价格和短板](/posts/2026-10-21-minimax-m3-1-flash/)
+- [MiniMax M3.1 Flash 权重放出：许可证解读](/posts/2026-10-23-minimax-m3-1-weights/)
+- [MiniMax M4 发布：2.74 万亿参数登陆国产芯片](/posts/minimax-m4-launch/)
+
+**阶跃 Step**
+- [阶跃 Step 模型档案](/posts/stepfun-step-guide/)
+- [Step 5 Preview 登顶 OpenRouter 趋势榜](/posts/2026-10-13-step-5-preview/)
+- [Step 5 开源复盘：协议、量化与成本](/posts/2026-10-15-step-5-review/)
+- [Step 5 正式发布：HungerG 真身与价格用法](/posts/stepfun-step-5-launch/)：12 月 1 日正式版，单价不变、任务成本降 36%，权重未放
+
+**智谱 GLM**
+- [智谱 GLM 模型档案](/posts/glm-guide/)：从 4.5 到 5.3-Flash 全版本、价格、MIT 许可证与国内用法，先看这页
+- [GLM-Legal：法律 agent 模型解读](/posts/2026-10-13-glm-legal/)
+- [智谱 GLM-5.4 发布：28 层跑两遍的旗舰模型](/posts/glm-5-4-loop-transformer/)：首个 Loop Transformer 旗舰，750B 参数、视觉理解与 1M 上下文，Coding Plan 已上，API 与权重待定
+
+**百度文心**
+- [百度 ERNIE 5.5 Flash 权重开源了](/posts/ernie-5-5-flash-preview-open-weights/)：280B 总参数、每 token 激活 14B、100 万上下文，Apache 2.0 协议，11 月 24 日上架 Hugging Face 与 ModelScope
+
+**美团 LongCat**
+- [LongCat-2.5 发布：万亿参数的长程 Agent 模型](/posts/longcat-2-5-launch/)
+- [LongCat-2.5 权重开源：1.6 万亿参数能下载，3.56TB 却拦住大多数人](/posts/longcat-2-5-open-weights/)：MIT 可商用，终端编码榜 88.4 分，BF16 约 3.56TB、示例部署 194 块国产加速器
+
+**通义千问 Qwen**
+- [通义千问 Qwen 模型档案](/posts/qwen-guide/)：Qwen3.8 版本、价格、许可证与国内用法，先看这页
+- [Qwen4-Max 预览上线：百万上下文、只开 15 天](/posts/qwen4-max-preview-launch/)：Qwen4 家族首个可用模型，11 月 25 日到期下线
+- [Qwen4-Max 正式上线：2.4 万亿参数按量计费，$1.50/$4.50——但旗舰本身不开源](/posts/qwen4-max-launch/)：11 月 16 日 GA，Work360 任务成本降 62% 是自家口径，基准读数冲突
+- [Qwen4-35B-A3B 开源：本地能跑吗，多少钱](/posts/qwen4-35b-a3b-open-weights/)：12 月 4 日 Qwen4 首款开放权重，Apache 2.0，API $0.06/$0.36，本地 Q4 量化约 35GB
+
+**腾讯混元**
+- [腾讯混元 Hy4 正式版发布：首次带视觉，还能操作电脑](/posts/hunyuan-hy4-launch/)
+
+**豆包**
+- [豆包大模型檔案](/posts/doubao-guide/)：從 1.8 到 Seed 2.1 全版本、價格、許可證與國內用法，先看這頁
+
+**视频模型：可灵、Seedance**
+- [可灵 AI 模型档案](/posts/kling-guide/)：从 1.0 到 4.0 全版本、价格、许可证与国内外用法，先看这页
+- [可灵 Kling 4.0 上手指南](/posts/2026-10-18-kling-4-guide/)
+- [Seedance 在即梦里怎么用](/posts/2026-10-14-seedance/)
+
+## 海外对标与开源格局
+
+- [Reflection Beam 模型档案](/posts/reflection-beam-guide/)
+- [Reflection Beam 解析：501B 的「西方 DeepSeek」](/posts/2026-10-08-reflection-beam-jiexi/)
+- [Beam 开源：Apache 2.0 许可证意味着什么](/posts/2026-10-18-reflection-beam/)
+
+## 相关支柱
+
+- 国行 iPhone 的 Apple Intelligence、OpenAI / Anthropic / Google / Meta 等海外闭源模型的动态，见 [AI前沿动态](/categories/ai前沿动态/)。
+
+## 行业观察
+
+- [腾讯云神秘 Agent 爬高德事件](/posts/2026-10-15-chinese-agent-fleet/)
+- [DeepSeek 开源超级 Agent 原型](/posts/deepseek-superagent-prototype/)：内部同款 Agent 系统改版开源，两天近万星，研究原型限定先说清
+
+下面是本分类全部文章，按发布时间倒序排列。
