@@ -16,11 +16,15 @@ showtoc: true
 
 ![插画：一位上班族坐在办公桌前用笔记本电脑写周报，桌上放着一周日历、待办清单和一杯咖啡，窗外是城市天色](/images/ai-weekly-report/cover.webp)
 
-## 视频版（55 秒）
+## 视频版（55 秒 + 36 秒）
 
 不想看长文的，先看这一集：从列素材到搭结构，演示怎么把一周的流水账交给 AI 整理成能交差的周报，带字幕，竖屏版与抖音同步。
 
 {{< video src="/videos/ai-weekly-report-ep02.mp4" poster="/images/ai-weekly-report/ep02-poster.jpg" caption="《周报写不出？5 步搞定》55 秒竖屏版" >}}
+
+年底写总结也不用硬憋，第 6 集讲年终总结：
+
+{{< video src="/videos/ai-weekly-report-ep06.mp4" poster="/images/ai-weekly-report/ep06-poster.jpg" caption="《年终总结写不出？流水账丢给 AI 提炼》36 秒竖屏版" >}}
 
 ## 1. 先搞清分工：AI 能干什么，不能干什么
 
@@ -180,6 +184,7 @@ showtoc: true
 
 - 2026-11-24：首发。
 - 2026-12-04：新增「视频版」一节，嵌入 55 秒竖屏短视频《周报写不出？5 步搞定》（AI 配音与字幕，演示列素材到搭结构），与抖音同步。
+- 2026-12-05：视频版补入第 6 集 36 秒竖屏短视频《年终总结写不出？流水账丢给 AI 提炼》（AI 配音与字幕，演示三步流程）。
 
 ## 相关阅读
 
