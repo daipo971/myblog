@@ -21,7 +21,7 @@ jobs:
 
           KEY = "4c7de597564440bd1e79e745d89361df"
           HOST = "xinqai.com"
-          cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=3)).date().isoformat()
+          cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)).date().isoformat()
 
           UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
           urls = []
