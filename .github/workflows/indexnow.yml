@@ -23,10 +23,12 @@ jobs:
           HOST = "xinqai.com"
           cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=3)).date().isoformat()
 
+          UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
           urls = []
           for sm in ["https://xinqai.com/zh-cn/sitemap.xml", "https://xinqai.com/en/sitemap.xml"]:
               try:
-                  xml = urllib.request.urlopen(sm, timeout=30).read().decode("utf-8", "ignore")
+                  req = urllib.request.Request(sm, headers=UA)
+                  xml = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
               except Exception as e:
                   print("sitemap fetch failed:", sm, e)
                   continue
