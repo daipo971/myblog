@@ -1,7 +1,7 @@
 ---
 title: 腾讯混元 Hy4 正式版：首次带视觉，还能操作电脑
 date: 2026-11-04T14:36:00+08:00
-lastmod: 2026-12-03T19:30:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 slug: hunyuan-hy4-launch
 categories:
   - 中国与开源模型

@@ -1,7 +1,7 @@
 ---
 title: "OpenAI 解散机器人团队：通用模型接手"
 date: 2026-11-14T21:10:00+08:00
-lastmod: 2026-12-03T19:30:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 categories: ["AI工具实测"]
 tags: ["快讯", "行业动态", "OpenAI"]

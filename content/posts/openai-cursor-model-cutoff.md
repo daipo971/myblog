@@ -1,7 +1,7 @@
 ---
 title: "Cursor用户注意：11月12日起GPT模型可能停用"
 date: 2026-11-08T12:25:00+08:00
-lastmod: 2026-12-03T19:30:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 categories: ["AI工具实测"]
 tags: ["快讯", "行业动态", "Cursor", "OpenAI"]
