@@ -1,7 +1,7 @@
 ---
 title: "六款中国模型被指用禁运芯片"
 date: 2026-11-14T10:00:00+08:00
-lastmod: 2026-12-03T19:30:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 categories: ["中国与开源模型"]
 tags: ["快讯", "国产大模型", "AI政策", "DeepSeek", "Kimi"]

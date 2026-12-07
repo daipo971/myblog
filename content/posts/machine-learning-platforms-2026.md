@@ -2,7 +2,7 @@
 title: "机器学习平台怎么选？2026 主流平台对比"
 description: "Google、AWS、Azure、Databricks 四大机器学习平台 2026 年实况对比：定位、核心能力、真实价格与免费额度逐项核对官方页面，附开源方案与国内可达的免费算力选择。"
 date: 2026-07-12T08:00:00+08:00
-lastmod: 2026-12-02T09:00:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 categories: ["AI工具实测"]
 tags: ["对比", "API", "本地部署", "Google"]

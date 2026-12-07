@@ -1,7 +1,7 @@
 ---
 title: "Reflection Beam 模型档案：501B 开源模型的规格、Apache 2.0 许可、跑分与部署门槛"
 date: 2026-10-28T06:30:00+08:00
-lastmod: 2026-12-03T19:30:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 categories: ["中国与开源模型"]
 tags: ["档案", "开源模型", "Reflection"]
