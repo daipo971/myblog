@@ -1,199 +1,510 @@
 /* ============================================
-   欣淇AI网 — 正常白色配色（2026-10-23 改版）
-   白底、深灰字、浅灰边框，跟普通网站一样
+   欣淇AI网 — Google 风彩色配色（2026-12-02 改版）
+   白底 + Google 四色点缀（蓝/红/黄/绿），浅色默认
    ============================================ */
 
-/* ---------- 整体背景：纯白 ---------- */
+/* ---------- 整体背景 ---------- */
 body {
-  background: #ffffff;
+  background: var(--theme);
 }
 
-/* ---------- 导航栏：白底浅灰下边线 ---------- */
+/* ---------- 导航栏：顶部四色条 + 白底 ---------- */
 .header {
-  background: #ffffff;
-  border-bottom: 1px solid #eeeeee;
+  background: var(--entry);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 6px rgba(60, 64, 67, 0.08);
+  position: relative;
+}
+
+.header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg,
+    #4285f4 0 25%, #ea4335 25% 50%, #fbbc04 50% 75%, #34a853 75% 100%);
 }
 
 .logo a {
-  color: var(--primary);
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #1a73e8, #188038);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #1a73e8;
 }
 
-/* ---------- 菜单链接 ---------- */
+/* ---------- 菜单链接：胶囊悬停 ---------- */
 .menu a {
   color: var(--secondary);
+  padding: 6px 12px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .menu a:hover {
-  color: var(--primary);
+  color: #1a73e8;
+  background: #e8f0fe;
 }
 
 .menu .active {
-  color: var(--primary);
+  color: #1a73e8;
+  background: #e8f0fe;
+  font-weight: 600;
   text-decoration: none;
+}
+
+[data-theme="dark"] .menu a:hover,
+[data-theme="dark"] .menu .active {
+  color: #8ab4f8;
+  background: rgba(138, 180, 248, 0.14);
 }
 
 /* ---------- 主题切换 ---------- */
 .theme-toggle {
   color: var(--secondary);
+  border-radius: 50%;
+  padding: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .theme-toggle:hover {
-  color: var(--primary);
+  color: #f9ab00;
+  background: #fef7e0;
 }
 
-/* ---------- 首页区域 ---------- */
+/* ---------- 首页 Hero：浅色渐变 ---------- */
 .home-info {
-  border: 1px solid #eeeeee;
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 40px var(--gap);
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, #e8f0fe 0%, #e6f4ea 55%, #fef7e0 100%);
+  border-radius: 16px;
+  padding: 44px var(--gap);
+  position: relative;
+  overflow: hidden;
+}
+
+.home-info::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: linear-gradient(90deg,
+    #4285f4 0 25%, #ea4335 25% 50%, #fbbc04 50% 75%, #34a853 75% 100%);
 }
 
 .home-info .entry-header h1 {
-  color: var(--primary);
   font-size: 40px;
   letter-spacing: 1px;
   line-height: 1.2;
+  background: linear-gradient(90deg, #1a73e8 0%, #188038 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #1a73e8;
 }
 
 .home-info .entry-content {
-  color: var(--secondary);
+  color: #3c4043;
   font-size: 16px;
   line-height: 1.8;
 }
 
-/* ---------- 联系卡片 ---------- */
-.home-contact-card {
-  background: #f9fafb;
-  border: 1px solid #e5e7eb;
+[data-theme="dark"] .home-info {
+  background: linear-gradient(135deg, #1f2a44 0%, #1d2b22 55%, #2b2718 100%);
 }
 
-.home-contact-card:hover {
-  background: #f3f4f6;
-  border-color: #d1d5db;
+[data-theme="dark"] .home-info .entry-content {
+  color: var(--content);
 }
 
-/* ---------- 文章卡片 ---------- */
-.post-entry {
+/* ---------- 联系卡片 / 商城卡片（覆盖 home_info 内嵌样式） ---------- */
+.home-info .home-contact-card {
   background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  transition: box-shadow 0.25s ease, transform 0.25s ease;
+  border: 1px solid #a8c7fa;
+  color: #3c4043;
+  box-shadow: 0 2px 8px rgba(26, 115, 232, 0.10);
 }
+
+.home-info .home-contact-card:hover {
+  background: #e8f0fe;
+  border-color: #1a73e8;
+  box-shadow: 0 4px 14px rgba(26, 115, 232, 0.18);
+}
+
+.home-info .home-contact-card svg {
+  color: #1a73e8;
+}
+
+.home-info .contact-email {
+  color: #1a73e8;
+}
+
+.home-info .contact-email:hover {
+  color: #1557b0;
+}
+
+.home-info .shop-float-card {
+  border: 1px solid #f9ab00;
+  border-left: 5px solid #f9ab00;
+  background: #ffffff;
+}
+
+.home-info .shop-float-card:hover {
+  border-color: #f9ab00;
+  box-shadow: 0 8px 24px rgba(249, 171, 0, 0.22);
+}
+
+.home-info .shop-float-title {
+  color: #b06000;
+}
+
+[data-theme="dark"] .home-info .home-contact-card,
+[data-theme="dark"] .home-info .shop-float-card {
+  background: var(--entry);
+  color: var(--content);
+}
+
+/* ---------- 文章卡片：四色轮换顶边 ---------- */
+.post-entry {
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-top: 4px solid #4285f4;
+  border-radius: 12px;
+  transition: box-shadow 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.post-entry:nth-of-type(4n+2) { border-top-color: #ea4335; }
+.post-entry:nth-of-type(4n+3) { border-top-color: #fbbc04; }
+.post-entry:nth-of-type(4n+4) { border-top-color: #34a853; }
 
 .post-entry:hover {
-  transform: translateY(-2px);
-  border-color: #d1d5db;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(60, 64, 67, 0.14);
 }
 
 .entry-header h2 a {
   color: var(--primary);
+  transition: color 0.2s ease;
+}
+
+.post-entry:hover .entry-header h2 a {
+  color: #1a73e8;
+}
+
+[data-theme="dark"] .post-entry:hover .entry-header h2 a {
+  color: #8ab4f8;
 }
 
 .entry-content {
   color: var(--secondary);
 }
 
-/* ---------- 标签 ---------- */
-.tags-list a, .terms-tags a, .tag a, .post-tags a {
-  background: #f5f5f5;
-  border: 1px solid #eeeeee;
-  border-radius: 6px;
+/* 卡片日期：浅蓝小签 */
+.entry-footer {
+  font-size: 14px;
+}
+
+.entry-footer > span[title] {
+  color: #1557b0;
+  background: #e8f0fe;
+  border-radius: 999px;
   padding: 2px 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+[data-theme="dark"] .entry-footer > span[title] {
+  color: #8ab4f8;
+  background: rgba(138, 180, 248, 0.14);
+}
+
+.post-meta > span[title] {
+  color: #1557b0;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .post-meta > span[title] {
+  color: #8ab4f8;
+}
+
+/* ---------- 标签：四色轮换胶囊 ---------- */
+.tags-list a, .terms-tags a, .tag a, .post-tags a {
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.tags-list a:nth-child(4n+1), .terms-tags a:nth-child(4n+1), .post-tags a:nth-child(4n+1) {
+  background: #e8f0fe; color: #1557b0; border-color: #a8c7fa;
+}
+.tags-list a:nth-child(4n+2), .terms-tags a:nth-child(4n+2), .post-tags a:nth-child(4n+2) {
+  background: #fce8e6; color: #a50e0e; border-color: #f2b8b5;
+}
+.tags-list a:nth-child(4n+3), .terms-tags a:nth-child(4n+3), .post-tags a:nth-child(4n+3) {
+  background: #fef7e0; color: #b06000; border-color: #fdd663;
+}
+.tags-list a:nth-child(4n+4), .terms-tags a:nth-child(4n+4), .post-tags a:nth-child(4n+4) {
+  background: #e6f4ea; color: #137333; border-color: #a8dab5;
 }
 
 .tags-list a:hover, .terms-tags a:hover, .tag a:hover, .post-tags a:hover {
-  background: #ececec;
-  border-color: #d9d9d9;
+  filter: brightness(0.96);
+  transform: translateY(-1px);
+}
+
+[data-theme="dark"] .tags-list a:nth-child(4n+1), [data-theme="dark"] .terms-tags a:nth-child(4n+1), [data-theme="dark"] .post-tags a:nth-child(4n+1) {
+  background: rgba(138, 180, 248, 0.16); color: #8ab4f8; border-color: rgba(138, 180, 248, 0.4);
+}
+[data-theme="dark"] .tags-list a:nth-child(4n+2), [data-theme="dark"] .terms-tags a:nth-child(4n+2), [data-theme="dark"] .post-tags a:nth-child(4n+2) {
+  background: rgba(242, 139, 130, 0.16); color: #f28b82; border-color: rgba(242, 139, 130, 0.4);
+}
+[data-theme="dark"] .tags-list a:nth-child(4n+3), [data-theme="dark"] .terms-tags a:nth-child(4n+3), [data-theme="dark"] .post-tags a:nth-child(4n+3) {
+  background: rgba(253, 214, 99, 0.16); color: #fdd663; border-color: rgba(253, 214, 99, 0.4);
+}
+[data-theme="dark"] .tags-list a:nth-child(4n+4), [data-theme="dark"] .terms-tags a:nth-child(4n+4), [data-theme="dark"] .post-tags a:nth-child(4n+4) {
+  background: rgba(129, 201, 149, 0.16); color: #81c995; border-color: rgba(129, 201, 149, 0.4);
+}
+
+/* ---------- 文章正文 ---------- */
+.post-content a {
+  color: #1a73e8;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(26, 115, 232, 0.35);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.post-content a:hover {
+  background: #e8f0fe;
+  border-bottom-color: #1a73e8;
+}
+
+[data-theme="dark"] .post-content a {
+  color: #8ab4f8;
+  border-bottom-color: rgba(138, 180, 248, 0.4);
+}
+
+[data-theme="dark"] .post-content a:hover {
+  background: rgba(138, 180, 248, 0.14);
+}
+
+.post-content h2 {
+  border-left: 5px solid #1a73e8;
+  padding-left: 12px;
+  margin-top: 1.6em;
+}
+
+.post-content h3 {
+  border-left: 4px solid #34a853;
+  padding-left: 10px;
+}
+
+.post-content h4 {
+  color: #b06000;
+}
+
+[data-theme="dark"] .post-content h4 {
+  color: #fdd663;
+}
+
+.post-content blockquote {
+  background: #e8f0fe;
+  border-left: 4px solid #1a73e8;
+  border-radius: 0 8px 8px 0;
+  color: #3c4043;
+  padding: 12px 18px;
+}
+
+[data-theme="dark"] .post-content blockquote {
+  background: rgba(138, 180, 248, 0.10);
+  color: var(--content);
+}
+
+.post-content table th {
+  background: #e8f0fe;
+  color: #1557b0;
+  border-color: #a8c7fa;
+}
+
+.post-content table tr:nth-child(even) td {
+  background: #f8f9fa;
+}
+
+[data-theme="dark"] .post-content table th {
+  background: rgba(138, 180, 248, 0.16);
+  color: #8ab4f8;
+  border-color: rgba(138, 180, 248, 0.35);
+}
+
+[data-theme="dark"] .post-content table tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.post-content hr {
+  border: none;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(90deg,
+    #4285f4 0 25%, #ea4335 25% 50%, #fbbc04 50% 75%, #34a853 75% 100%);
+  opacity: 0.65;
+}
+
+/* 行内代码：浅灰底 + 红字 */
+.post-content code:not(pre code) {
+  background: #f1f3f4;
+  color: #c5221f;
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+
+[data-theme="dark"] .post-content code:not(pre code) {
+  background: rgba(242, 139, 130, 0.14);
+  color: #f28b82;
+}
+
+pre, .chroma {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+/* 目录 */
+.toc a:hover {
+  color: #1a73e8;
+}
+
+.toc .active {
+  color: #1a73e8;
+  font-weight: 600;
+}
+
+/* 上一篇/下一篇 */
+.paginav a:hover {
+  border-color: #1a73e8;
+  background: #e8f0fe;
+}
+
+[data-theme="dark"] .paginav a:hover {
+  background: rgba(138, 180, 248, 0.12);
 }
 
 /* ---------- 分页 ---------- */
 .page-link {
-  background: #ffffff;
+  background: var(--entry);
   border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .page-link:hover {
-  background: #f5f5f5;
-  border-color: #d9d9d9;
+  background: #e8f0fe;
+  border-color: #a8c7fa;
+  color: #1557b0;
 }
 
 .current .page-link {
-  background: #e5e7eb;
-  border-color: #d1d5db;
-  color: var(--primary);
+  background: #1a73e8;
+  border-color: #1a73e8;
+  color: #ffffff;
+  font-weight: 700;
 }
 
-/* ---------- 页脚 ---------- */
+/* ---------- 页脚：浅灰蓝底 + 四色顶边 ---------- */
 .footer {
-  background: #ffffff;
-  border-top: 1px solid #eeeeee;
+  background: #f8f9fa;
+  border-top: none;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg,
+    #4285f4 0 25%, #ea4335 25% 50%, #fbbc04 50% 75%, #34a853 75% 100%);
+  opacity: 0.8;
 }
 
 .footer a:hover {
-  color: var(--primary);
+  color: #1a73e8;
 }
 
-/* ---------- 回到顶部 ---------- */
+[data-theme="dark"] .footer {
+  background: var(--entry);
+}
+
+/* ---------- 回到顶部：蓝按钮 ---------- */
 .top-link {
-  background: #ffffff;
-  border: 1px solid #dddddd;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #1a73e8;
+  border: none;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(26, 115, 232, 0.35);
 }
 
 .top-link:hover {
-  background: #f5f5f5;
+  background: #1557b0;
   transform: translateY(-2px);
+}
+
+.top-link svg {
+  fill: #ffffff;
 }
 
 /* ---------- 搜索 ---------- */
 .search-form input {
-  background: #ffffff;
-  border: 1px solid #dddddd;
+  background: var(--entry);
+  border: 1px solid var(--border);
   color: var(--primary);
+  border-radius: 999px;
 }
 
 .search-form input:focus {
-  border-color: #aaaaaa;
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.18);
+  outline: none;
 }
 
 .searchResults .focus, .searchResults li:active {
-  background: #f5f5f5;
+  background: #e8f0fe;
 }
 
-/* ---------- 代码块 ---------- */
-pre, .chroma {
-  border-radius: 10px;
-  border: 1px solid #eeeeee;
-}
-
-/* ---------- 滚动条（普通灰） ---------- */
+/* ---------- 滚动条 ---------- */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 9px;
+  height: 9px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #f1f3f4;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c1c1c1;
-  border-radius: 4px;
+  background: #a8c7fa;
+  border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #a8a8a8;
+  background: #1a73e8;
+}
+
+/* ---------- 选中文字 ---------- */
+::selection {
+  background: rgba(26, 115, 232, 0.22);
 }
 
 /* ========== 手机端适配 ========== */
 @media screen and (max-width: 768px) {
   .home-info {
     padding: 28px 16px;
-    border-radius: 12px;
+    border-radius: 14px;
   }
 
   .home-info .entry-header h1 {
@@ -228,22 +539,4 @@ pre, .chroma {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-/* ---------- 首页文章卡片日期（保留日期显示，改普通灰色） ---------- */
-.entry-footer {
-  font-size: 14px;
-}
-.entry-footer > span[title] {
-  color: #6b7280;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-.entry-footer > span[title]::before {
-  content: "📅 ";
-}
-/* 文章页日期同样处理 */
-.post-meta > span[title] {
-  color: #6b7280;
-  font-weight: 600;
 }
