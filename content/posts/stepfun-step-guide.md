@@ -1,7 +1,7 @@
 ---
 title: "阶跃 Step 模型档案：Step 5 正式版规格、价格、权重状态与「1/8 成本」争议"
 date: 2026-10-28T06:20:00+08:00
-lastmod: 2026-12-03T10:55:00+08:00
+lastmod: 2026-12-08T09:40:00+08:00
 draft: false
 categories: ["中国与开源模型"]
 tags: ["档案", "国产大模型", "开源模型", "阶跃星辰"]
@@ -96,7 +96,7 @@ showtoc: true
 ## 怎么用
 
 1. **阶跃开放平台 API**：模型 ID `step-5`，人民币 ¥7 / ¥0.70 / ¥20，3 种接口格式同时兼容 OpenAI 与 Anthropic 两套格式，已有代码迁移成本低（基于文档的推断，未做本站实测）。
-2. **编程工具内直接选**：Qoder / Qoder IDE 限时 0.18 倍积分（四折）上线价，恢复原价时间官方未公布；Command Code GOAT 档位内含 Step 5。注意 HungerG 的免费期已于 11 月 30 日结束，现在不是免费。
+2. **编程工具内直接选**：Qoder / Qoder IDE 限时 0.18 倍积分（四折）上线价，恢复原价时间官方未公布；Command Code GOAT 档位内含 Step 5。OpenCode Go 限时活动（北京时间 12 月 8 日零时至 12 月 22 日零时）：Step 5 额度由每月 $15 档升至 $60 档，$10 订阅两周可用，账目与避坑见[Step 5 升 $60 档：OpenCode Go 值不值](/posts/step5-opencode-go-promo/)。注意 HungerG 的免费期已于 11 月 30 日结束，现在不是免费。
 3. **第三方平台**：OpenRouter `stepfun/step-5`（美元 $1.00 / $0.10 / $2.70）；Preview 另有 Vercel AI Gateway、腾讯 WorkBuddy（限免已结束）。
 4. **自己部署**：正式版权重未放出，暂时不能本地部署。Preview 权重 BF16 体积约 1.2TB，官方 vLLM 镜像 `vllm/vllm-openai:step-5-preview`；FP8 单节点需 4×B300，BF16 需 8×B300 或 16×H200。个人工作站跑不动。
 5. **社区量化（Preview）**：已有 GGUF 版（256GB 起），但 llama.cpp 主线暂不支持该架构，只能用 ik_llama.cpp 分支，还很早期。
@@ -139,12 +139,14 @@ HungerG 的免费盲测期已于 11 月 30 日结束。可以走阶跃开放平�
 ## 相关报道
 
 - [阶跃 Step 5 发布：HungerG 真身与价格用法](/posts/stepfun-step-5-launch/)
+- [Step 5 升 $60 档：OpenCode Go 值不值](/posts/step5-opencode-go-promo/)
 - [开源倒计时：Step 5 Preview 登顶 OpenRouter 趋势榜](/posts/2026-10-13-step-5-preview/)
 - [Step 5 开源复盘：协议改了、量化来了，「1/8 成本」经不经得起算](/posts/2026-10-15-step-5-review/)
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)
 
 ## 更新记录
 
+- 2026-12-08：新增 OpenCode Go 限时活动——Step 5 额度 12 月 7 日起由每月 $15 档升至 $60 档（北京时间 12 月 8 日零时至 12 月 22 日零时），活动后档位官方未明示；专篇见[Step 5 升 $60 档：OpenCode Go 值不值](/posts/step5-opencode-go-promo/)，事实核对日期 2026-12-08。
 - 2026-12-03：合并 Step 5 正式版要点——正式发布与 HungerG 时间线、五档推理与三套 API 格式、AA 智能指数 40 分（同版本口径，纠正旧 44 分的跨版本误读）、缓存价与任务成本降 36%、正式版权重未放状态与四条接入渠道；事实核对日期 2026-12-02。
 - 2026-10-28：建立档案页，收录 Step 5 发布、开源、许可证和价格信息。
 - 2026-10-28：补充常见问题
