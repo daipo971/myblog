@@ -65,6 +65,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 ## 图片、视频与声音
 
 - [AI 图片生成横评](/posts/ai-image-generation-comparison-2026/) · [Midjourney 完整教程](/posts/midjourney-complete-guide-2026/) · [AI 设计工具横评](/posts/ai-design-tools-comparison-2026/)
+- [Nano Banana 3 怎么用？图片能拆层改](/posts/nano-banana-3-launch/)：Google 12 月 8 日新图像模型，拆图层、单物体编辑、透明底与可编辑 SVG，API 1K 每张 $0.0336，附国内门槛
 - [AI 视频生成横评](/posts/ai-video-generation-comparison-2026/) · [免费 AI 视频生成工具](/posts/free-ai-video-generators-2026/) · [AI 视频剪辑工具](/posts/ai-video-editing-tools-2026/)
 - [AI 语音克隆与 TTS](/posts/ai-voice-clone-tts-tools-2026/) · [AI 音乐生成](/posts/ai-music-generation-2026/) · [ElevenLabs SFX v3：文字生成音效](/posts/elevenlabs-sfx-v3/)
 - [ChatGPT 能做 GIF 了：免费号实测教程](/posts/chatgpt-gif-guide/)：聊天框里一句话或一张照片生成可调速的 GIF，附照片模式会重绘构图的实测提醒
