@@ -7,6 +7,7 @@ description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评�
 
 ## 先选一个主力 AI
 
+- [普通人学AI从哪开始？一条能走完的路线图](/posts/ai-beginner-roadmap/)：选一个主力工具，四周把提问、办公、查证、习惯依次练顺的入门路线。
 - [ChatGPT vs Claude vs Cursor 深度对比](/posts/chatgpt-vs-claude-vs-cursor-guide/)：三个最常用工具怎么选、怎么搭配。
 - [ChatGPT 完全指南：版本、会员、功能一览](/posts/chatgpt-guide/)：现在是哪个模型、免费版够不够用、Plus 与 Pro 三档怎么选。
 - [Gemini 完全指南：版本、会员、功能一览](/posts/gemini-guide/)：Gemini 4 三模型分工、订阅五档与 API 价格，附 12 月涨价提醒。
