@@ -1,7 +1,7 @@
 ---
 title: "Gemini Minis 国内能用吗？先过三道门"
 date: 2026-12-10T09:36:00+08:00
-lastmod: 2026-12-10T09:36:00+08:00
+lastmod: 2026-12-10T10:45:00+08:00
 draft: false
 categories: ["AI工具实测"]
 tags: ["快讯", "AI Agent", "AI办公", "Gemini", "Google"]
@@ -13,6 +13,20 @@ showtoc: true
 先说结论：**12 月 9 日，Google 正式把 Gemini 智能体（Gemini agent）推进 Google Workspace，并推出一类专门干活的智能体 Minis——团队版 Minis 每个都有自己的 Workspace 账号、邮箱地址、云盘和日历，像新员工一样被拉进群、被分享文件夹。**但国内用户今天打开大概率还用不上，这不是操作错了，而是三道门叠在一起：存量客户分批推送排在后面、Minis 的预览资格卡套餐档位、Google 帮助页的地区口径与发布文的「全球推出」对不上。**在用 Workspace 的团队值得现在就把管理员开关和权限规划好；个人 Google 账号用户这一轮不在名单里；想为 Minis 专门升级套餐的人，建议先等推送和地区口径明朗再花钱。**本文依据 Google Workspace 官方博客、Google Cloud 官方博客与 Workspace 帮助页整理，核对日期为 2026 年 12 月 10 日；本站未实际开通 Minis，功能与效果类表述均为官方说法，标注「未证实」处为官方页面口径不一致或本站无法验证的事项。
 
 ![插画：蓝色团子形 AI 助手在办公桌前用笔记本电脑，胸前有邮件徽章，绿色和黄色小助手在旁边传递文件夹，周围漂浮日历与文档卡片，象征 Gemini Minis 智能体在 Workspace 里协作办公](/images/gemini-minis-launch/cover.webp)
+
+## 2026-12-10 实测：开了 Beta，Team 试用进的是候补名单
+
+发布当天上午，我用自己的 Google Workspace 租户（Business Starter，土耳其区结算）按官方路径实测了一遍，结果如下。
+
+第一步，管理台打开 Gemini Beta：admin.google.com 进入「Gemini in Workspace > Beta 版功能」，把开关设为 On 并保存。这一步顺利完成，开关本身不受套餐限制。
+
+![Google Workspace 管理台中 Gemini Beta 功能开关已设为 On](/images/gemini-minis-launch/test-beta-on.jpg)
+
+第二步，开 Gemini Team 的 30 天试用：从 Gemini for business 入口登录后提交，页面没有进入试用开通流程，而是返回一句「當您的帳戶可以使用 Gemini Team 時，我們會通知您」——也就是候补名单，账户当前还不具备开通资格。
+
+![Gemini Team 试用提交后返回候补通知页面](/images/gemini-minis-launch/test-waitlist.jpg)
+
+这次实测的结论很明确：非美国的 Starter 存量租户，今天走不通 Minis 的开通路径。Beta 开关打开只是拿到了排队资格，真正的门槛是分批推送轮次和地区口径，两道门都不是用户侧能操作的。已经加入候补名单，Google 通知开通后再补测创建 Minis 的实际体验；在此之前，不建议为 Minis 升级套餐——升了 Plus，地区门和分批门依然在。
 
 ## 1. 发生了什么：12 月 9 日 Google 三线同发
 
