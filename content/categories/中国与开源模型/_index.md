@@ -17,6 +17,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [DeepSeek 完全指南与版本档案](/posts/deepseek-complete-guide-2026/)
 - [DeepSeek-V4.1-Flash 发布与国内使用指南](/posts/2026-10-18-deepseek-v41-flash/)
 - [六款中国模型被指用禁运芯片](/posts/blackwell-fingerprint-chinese-models/)：前 OpenAI 研究员的权重指纹报告，未证实违法，四家公司未回应
+- [LobsterAI 3.0 怎么用？手机能远程给电脑派活](/posts/lobsterai-3-guide/)：国产 DeepSeek Harness 引擎，手机 App 远程给电脑派活，国内可直接下载的本地办公智能体。
 
 **Kimi（月之暗面）**
 - [Kimi 模型档案](/posts/kimi-guide/)：全版本、价格、开源进度，先看这页
