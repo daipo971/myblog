@@ -1,7 +1,7 @@
 ---
 title: "Gemini Minis 国内能用吗？先过三道门"
 date: 2026-12-10T09:36:00+08:00
-lastmod: 2026-12-10T10:45:00+08:00
+lastmod: 2026-12-11T22:15:00+08:00
 draft: false
 categories: ["AI工具实测"]
 tags: ["快讯", "AI Agent", "AI办公", "Gemini", "Google"]
@@ -27,6 +27,8 @@ showtoc: true
 ![Gemini Team 试用提交后返回候补通知页面](/images/gemini-minis-launch/test-waitlist.jpg)
 
 这次实测的结论很明确：非美国的 Starter 存量租户，今天走不通 Minis 的开通路径。Beta 开关打开只是拿到了排队资格，真正的门槛是分批推送轮次和地区口径，两道门都不是用户侧能操作的。已经加入候补名单，Google 通知开通后再补测创建 Minis 的实际体验；在此之前，不建议为 Minis 升级套餐——升了 Plus，地区门和分批门依然在。
+
+等候补期间想先上手同类能力，有两条现成的路：国产的 [LobsterAI 3.0](/posts/lobsterai-3-guide/) 手机远程给电脑派活、国内可直接下载；想要能替你打电话办事的个人智能体，看 [Pickle](/posts/pickle-guide/)，邀请制但国内可用美国号注册。
 
 ## 1. 发生了什么：12 月 9 日 Google 三线同发
 
@@ -135,6 +137,8 @@ Minis 还没轮到多数人，但智能体本体的用法可以先想清楚，�
 | 个人 Gmail 或 Google One 用户 | 本轮不用看 | 官方明确排除个人账号 |
 | 想自动化周报、纪要、对账的办公人 | 先跑人工模板流程 | 模板跑顺后 Minis 才能接手，本站教程可直接抄 |
 | 只想找个人常驻助手 | 看 ChatGPT dot 路线 | Minis 是团队产品，个人场景不对症 |
+
+四条智能体路线横向比：云端团队版看本文 Minis，个人常驻助手看 [Claude Duet](/posts/claude-duet-ga/)，本地可控看 [LobsterAI 3.0](/posts/lobsterai-3-guide/)，能打电话办事看 [Pickle](/posts/pickle-guide/)。
 
 一句话收尾：Gemini Minis 的意义不在于又一个聊天机器人发布，而在于智能体开始以「同事」的身份进入办公软件——有工号、有邮箱、有权限边界、能被审计。这对企业是真正的生产力工具形态，对个人用户则暂时无关。国内团队的正确动作是自查三道门、把权限和模板先准备好，等推送轮到时直接上线，而不是今天就为预览功能花钱升级。后续本站会在[Gemini 完全指南](/posts/gemini-guide/)同步 Minis 的推送范围与档位变化，更多工具动态见[AI工具实测](/categories/ai工具实测/)中心页。
 

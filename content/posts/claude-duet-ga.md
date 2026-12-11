@@ -1,7 +1,7 @@
 ---
 title: "Claude Duet 候补取消：国内能用吗？"
 date: 2026-12-11T09:36:00+08:00
-lastmod: 2026-12-11T09:36:00+08:00
+lastmod: 2026-12-11T22:15:00+08:00
 draft: false
 categories: ["AI工具实测"]
 tags: ["快讯", "AI Agent", "AI办公", "Claude", "Anthropic"]
@@ -54,7 +54,7 @@ Duet 转正之后，海外三家头部实验室的主动型智能体全部进入
 - **OpenAI Dots**：OpenAI 的常开型智能体路线，9 月底推出、12 月初向 Plus 订阅全球开放，本站此前报道过其开通情况（见[《ChatGPT Dots 向 Plus 全球开放》](/posts/chatgpt-dots-plus-rollout/)）。与 Duet 相比，Dots 更强调常开在线与跨设备触达。
 - **Gemini Minis（Google）**：12 月 9 日随 Gemini 智能体进入 Workspace，团队版每个 Minis 有独立账号和邮箱（见[《Gemini Minis 国内能用吗？先过三道门》](/posts/gemini-minis-launch/)）。Minis 嵌在办公套件内部，Duet 是独立应用加连接器生态，两种路线分别押注「长在办公软件里」和「连接所有软件」。
 
-三者的共同点是都不再等用户提问，而是主动巡检、主动备好草稿、动手前请示。对普通用户的实际差别主要在三处：你现有的订阅在哪家、你的工作数据在哪个生态里（Gmail 和 Google Drive 用户更贴近 Minis，Slack 和多工具混用用户更贴近 Duet 的连接器路线）、以及额度规则是否划算。没有哪一家宣布支持中国大陆官方开通，国内用户现阶段能直接体验的仍是国产智能体产品，海外三家的价值主要是看清产品方向。
+三者的共同点是都不再等用户提问，而是主动巡检、主动备好草稿、动手前请示。对普通用户的实际差别主要在三处：你现有的订阅在哪家、你的工作数据在哪个生态里（Gmail 和 Google Drive 用户更贴近 Minis，Slack 和多工具混用用户更贴近 Duet 的连接器路线）、以及额度规则是否划算。没有哪一家宣布支持中国大陆官方开通，国内用户现阶段能直接体验的仍是国产智能体产品，海外三家的价值主要是看清产品方向。想要本地运行、国内直接能装的路线，可对比 [LobsterAI 3.0](/posts/lobsterai-3-guide/) 的手机远程派活方案；想要能替你打电话办事的，看 [Pickle](/posts/pickle-guide/)。
 
 ## 5. 谁值得现在开通，谁应该再等等
 
