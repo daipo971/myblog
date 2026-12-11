@@ -80,6 +80,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 - [AI 笔记软件对比](/posts/ai-note-taking-comparison-2026/) · [AI PDF 工具](/posts/ai-pdf-tools-comparison-2026/)
 - [AI 生成 PPT](/posts/ai-presentation-tools-2026/) · [AI 数据分析](/posts/ai-data-analysis-tools-2026/)
 - [Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)：PDF、文档、表格、幻灯片生成后直接在对话里改
+- [年终总结怎么写？用 AI 5 步从流水账到述职汇报](/posts/ai-year-end-summary/)：先把全年周报拼成素材库，再按成果线逐条写背景、做法、结果，附三个可复制提示词和述职追问预判
 
 ## 工具新品
 
