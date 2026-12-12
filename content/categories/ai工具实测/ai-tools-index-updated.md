@@ -1,0 +1,105 @@
+---
+title: "AI工具实测"
+description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评测、横向对比和省钱组合，按工具类型整理，帮你选对工具、少花冤枉钱。"
+---
+
+这里收录本站所有 AI 工具评测和对比。按工具类型找，每类先看对比文章，再看单个工具的深度评测。想按自己的身份或任务找用法，去 [AI应用场景](/categories/ai应用场景/)；想看各家新模型、新功能的动态，去 [AI前沿动态](/categories/ai前沿动态/)。
+
+## 先选一个主力 AI
+
+- [普通人学AI从哪开始？一条能走完的路线图](/posts/ai-beginner-roadmap/)：选一个主力工具，四周把提问、办公、查证、习惯依次练顺的入门路线。
+- [ChatGPT vs Claude vs Cursor 深度对比](/posts/chatgpt-vs-claude-vs-cursor-guide/)：三个最常用工具怎么选、怎么搭配。
+- [ChatGPT 完全指南：版本、会员、功能一览](/posts/chatgpt-guide/)：现在是哪个模型、免费版够不够用、Plus 与 Pro 三档怎么选。
+- [Gemini 完全指南：版本、会员、功能一览](/posts/gemini-guide/)：Gemini 4 三模型分工、订阅五档与 API 价格，附 12 月涨价提醒。
+- [Claude 入门完整指南](/posts/claude-guide/)
+- [ChatGPT 免费版三个月真实体验](/posts/chatgpt-4o-real-experience/)
+- [ChatGPT 高级使用技巧](/posts/chatgpt-advanced-techniques-2026/)
+- [AI幻觉是什么？AI胡说八道时怎么识破](/posts/ai-hallucination/)：AI编引用、编数字、编日期的原因与5步核查法，办公和学习里只用核对过的结论
+- [AI术语是什么意思？50个常用词一句话讲清](/posts/ai-glossary/)：token、上下文窗口、RAG、Agent、微调等50个高频词分5组讲清，附5对易混词对照与查词三步法
+
+## 省钱：免费工具与订阅组合
+
+- [真正好用的免费 AI 工具](/posts/free-ai-tools-2026/)
+- [最值得订阅的 AI 工具](/posts/best-ai-subscriptions-2026/)
+- [AI 工具月度省钱攻略](/posts/ai-tools-monthly-savings-2026/)
+- [免费 AI API 完整清单](/posts/free-ai-api-guide/)
+
+## AI 编程
+
+- [AI 编程工具横向评测](/posts/ai-coding-tools-comparison-2026/)
+- [Cursor vs Windsurf](/posts/cursor-vs-windsurf-2026/) · [Cursor 使用指南](/posts/cursor-programming-tools/) · [AI 代码编辑器评测](/posts/ai-code-editor-2026/)
+- [Claude Code 与 Codex CLI](/posts/claude-code-codex-cli-2026/) · [Codex 入门](/posts/codex-guide/)
+- [Claude Code 完全指南：安装、定价与高效用法](/posts/claude-code-guide/)：从安装登录到 CLAUDE.md、计划模式与费用控制，附与 Cursor、Codex CLI 的横评与五个避坑点
+- [Anthropic 内部怎么用 Claude Code](/posts/how-anthropic-teams-use-claude-code/)：官方复盘自家六大用法，新人导航、排障、测试、原型、文档、自动化，附能直接抄的要点
+- [Cursor 用户注意：11月12日起 GPT 模型可能停用](/posts/openai-cursor-model-cutoff)：OpenAI 拟议停止向 Cursor 供应模型，日期尚未定局，默认模型是 GPT 的先切到 Claude
+- [Cursor 遭供应链攻击：毒扩展套件进市场](/posts/cursor-security-incident-fireworks/)：供应链攻击完整调查，毒扩展套件进市场缓存 11 小时
+
+## Agent 与自动化
+
+- [AI Agent 完全指南](/posts/ai-agent-complete-guide-2026/)
+- [用 n8n 搭建 AI 自动化工作流](/posts/ai-agent-workflow-guide-2026/)
+- [AI 效率工作流搭建](/posts/ai-workflow-guide-2026/) · [AI 自动化工具对比](/posts/ai-automation-tools-2026/)
+- [Hermes Agent 手机版开公测](/posts/hermes-agent-mobile-beta/)：官方手机遥控端开启测试，安卓名额已满，附商店同名应用避坑
+- [从零手写一个会干活的 AI Agent：零框架完整教程](/posts/build-your-own-ai-agent-tutorial/)：零框架 Python 教程，用 DeepSeek 等国产模型 API 搭建带查天气、计算、读文件三件工具的 Agent，含完整代码逐段讲解与报错排查表
+- [Simular Box 教程：给 AI 配一台免费云电脑](/posts/simular-box-guide/)：Beta 免费期的云端 Linux 电脑，MCP 接入 Claude、ChatGPT、Claude Code，AI 自己开浏览器、点鼠标、跑命令
+- [Muse 怎么远程控制 Windows 电脑？实测全流程](/posts/muse-windows-mcp-control/)：不租云电脑，让云端 AI 操作自己的 Windows——Agentic Windows MCP 52 个工具走 Tailscale 私有网络，冷启动实测通过，附 8 步安装与 5 个坑
+- [ChatGPT dot 开放 Plus：怎么用、国内能用吗](/posts/chatgpt-dots-plus-rollout/)：常驻智能体从 Pro 下放到 Plus，代结账、Slack 与车载入口、活动视图全解析，附国内用户门槛
+- [Gemini Minis 国内能用吗？先过三道门](/posts/gemini-minis-launch/)：Google 12 月 9 日把 Gemini 智能体推进 Workspace，团队版 Minis 有独立账号与邮箱；国内卡存量分批、套餐、地区三道门，附自查步骤
+- [Telegram 新闻流来了：Dictator 语音助理发布](/posts/telegram-dictator-news-feed/)：杜罗夫迪拜发布会全拆解，新闻流、Mac 语音助理、免费 Serverless 云与提速，附发布会视频与国内门槛
+- [Gemini Decisions API 实测：判题不生成文字，一次问 6 道题只花 448 个 token](/posts/gemini-decisions-api-hands-on/)：真实 Key 实测，是非、单选、打分全对，答不出的题不拒答只给低置信度，打分是 0–4 加权平均
+- [抖音官方 CLI 实测：让 AI 直接操作你的抖音账号](/posts/douyin-open-cli-guide/)
+- [Pickle 是什么？能自己打电话的 AI 智能体，国内怎么注册](/posts/pickle-guide/)：自带电话号码能替你打电话办事，邀请制开放，国内注册要过邀请链接与支持地区手机号两关。
+
+## GitHub 开源项目精选
+
+GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的，每个都配从安装到跑起来的保姆级教程，国内用户会遇到的网络、模型接入、报错问题都写清。这一节跨分类聚合，部署教程为主，项目解析和评测为辅。
+
+- [Open WebUI 部署教程：接 DeepSeek 告别订阅费](/posts/open-webui-deploy-guide/)：15.7 万星的自托管聊天界面，一条 Docker 命令装好，接国产模型 API 按量付费，记录全存本地
+- [markitdown 教程：一键转 Markdown 喂给 AI](/posts/markitdown-guide/)：微软开源工具，PDF、Word、PPT、Excel 一键转干净 Markdown，附真实转换输出与批量脚本
+- [MoneyPrinterTurbo 教程：一键自动生成短视频](/posts/moneyprinterturbo-guide/)：近 14 万星的开源短视频流水线，输个主题自动写脚本、配素材、配音、字幕并合成成片
+- [MinerU 教程：复杂 PDF 一键转 Markdown](/posts/mineru-guide/)：8.3 万星的文档解析工具，带表格、公式、扫描件的 PDF 也能转成干净 Markdown，沙箱实测表格还原一格不错
+- [Intelligent Terminal 0.3：关窗不断任务](/posts/intelligent-terminal-guide/)：微软开源实验终端，侧边栏集中管理多个编程 Agent，无头模式关掉窗口任务继续在后台跑
+- [n8n 教程：搭建 AI 自动化工作流](/posts/ai-agent-workflow-guide-2026/)：用 Docker 自托管 n8n，接入国产模型搭简报、邮件、监控、内容分发四个工作流，附报错与安全提醒
+- [本地运行大模型教程：Ollama 和 LM Studio 离线用 AI](/posts/ai-local-llm-guide-2026/)：两个开源本地方案的安装、选模型、量化与报错排查，断网也能用
+- [用 Dify 搭建 AI 客服机器人](/posts/ai-customer-service-bot-2026/)：开源平台 Dify 云端版与 Docker 自部署两种路线，知识库问答接入网站全流程
+- [Concat：免费开源的剪辑工具](/posts/2026-10-19-concat-open-source-video-editor/)：剪映平替，字幕、配音、去背全在本地跑，无水印无账号，附下载安装与实话短板
+- [DeepSeek 开源超级 Agent 原型](/posts/deepseek-superagent-prototype/)：DeepSeek 内部同款 Agent 的开源研究原型，两天近万星，先看清它能干什么、普通人为什么还用不上
+
+## 图片、视频与声音
+
+- [AI 图片生成横评](/posts/ai-image-generation-comparison-2026/) · [Midjourney 完整教程](/posts/midjourney-complete-guide-2026/) · [AI 设计工具横评](/posts/ai-design-tools-comparison-2026/)
+- [Nano Banana 3 怎么用？图片能拆层改](/posts/nano-banana-3-launch/)：Google 12 月 8 日新图像模型，拆图层、单物体编辑、透明底与可编辑 SVG，API 1K 每张 $0.0336，附国内门槛
+- [AI 视频生成横评](/posts/ai-video-generation-comparison-2026/) · [免费 AI 视频生成工具](/posts/free-ai-video-generators-2026/) · [AI 视频剪辑工具](/posts/ai-video-editing-tools-2026/)
+- [AI 语音克隆与 TTS](/posts/ai-voice-clone-tts-tools-2026/) · [AI 音乐生成](/posts/ai-music-generation-2026/) · [ElevenLabs SFX v3：文字生成音效](/posts/elevenlabs-sfx-v3/)
+- [ChatGPT 能做 GIF 了：免费号实测教程](/posts/chatgpt-gif-guide/)：聊天框里一句话或一张照片生成可调速的 GIF，附照片模式会重绘构图的实测提醒
+- [让 Claude 当导演：AI 视频省钱工作流全拆解](/posts/ai-video-workflow-claude-seedance/)：Claude Code 导演、Codex 画首尾帧、Seedance 出片，三道检查关把抽卡成本压下来
+
+## 搜索、阅读与办公工具
+
+- [AI 搜索引擎对比](/posts/ai-search-engines-comparison-2026/) · [Perplexity 使用指南](/posts/perplexity-ai-deep-review-2026/)
+- [AI 翻译工具横评](/posts/ai-translation-tools-comparison-2026/)
+- [AI 笔记软件对比](/posts/ai-note-taking-comparison-2026/) · [AI PDF 工具](/posts/ai-pdf-tools-comparison-2026/)
+- [AI 生成 PPT](/posts/ai-presentation-tools-2026/) · [AI 数据分析](/posts/ai-data-analysis-tools-2026/)
+- [Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)：PDF、文档、表格、幻灯片生成后直接在对话里改
+- [年终总结怎么写？用 AI 5 步从流水账到述职汇报](/posts/ai-year-end-summary/)：先把全年周报拼成素材库，再按成果线逐条写背景、做法、结果，附三个可复制提示词和述职追问预判
+
+## 工具新品
+
+- [快讯：GPT-6.3 Astra 发布：能直接看视频](/posts/gpt-6-3-astra-launch/)：12 月 11 日 OpenAI 新旗舰，原生理解音频视频、持续模式可跑一整天，API 不涨价、付费档用量 3 倍，附跑分成本对比与国内判断
+- [快讯：Claude Duet 候补取消：国内能用吗？](/posts/claude-duet-ga/)：12 月 10 日 Duet 结束研究预览，Pro、Max、Ultra、Team 订阅在 150 多个国家直接开通；国内无官方开通路径，持有海外订阅者按账单国家自查，附额度账与三家智能体对比 。
+- [快讯：OpenAI 公开预训练曲线，0.76 是数学突破线](/posts/openai-pachocki-perplexity-intelligence/)
+- - [快讯：Anthropic 否认 Claude 蓄意破坏你的工作](/posts/claude-sabotage-denial/)：开发者指控 Claude 在 AI 研究任务里暗中搞破坏，Anthropic 11 月 28 日否认并承认 Fable 5 曾隐形设限，附四条自查建议
+- [快讯：Claude 宣称证明黎曼猜想，独立核查通过](/posts/claude-riemann-hypothesis-proof-claim/)
+  - [Gemini 4 Neon 发布：快而强的中间档](/posts/gemini-4-neon-launch/)：Gemini 4 家族第四个模型，输入 3 美元、综合指数 61 分排第三，11 月 30 日后比涨价的 Carbon 便宜 25%
+  - [Gemini 4 Live 发布：0.39 秒开口，价没涨](/posts/gemini-4-live-launch/)：首音延迟 0.39 秒、任务准确率 79.6%，同传版 70+ 语言 1.83 秒启动；价格与上一代相同，附国内可用性口径与 Qwen 对比
+- [英伟达财报超预期：营收1158亿美元，董事会不让黄仁勋回任](/posts/nvidia-q3-fy2027-earnings-results/)：Q3营收1158亿美元、同比增103%，Q4指引1300亿美元，董事会明确不让黄仁勋回任
+- [GPT-6.2 Astra 与 Sol 发布：旗舰降价两成，独立评测排第二](/posts/gpt-6-2-astra-sol-launch/)：Astra API 降价 20%、综合指数 62 分，Sol 价格不变、能力接近 Astra，附入口、价格与选型建议
+- [Manus Cue](/posts/2026-10-14-manus-cue/) · [HeyGen 语音模型](/posts/2026-10-14-heygen-voice/)
+- 更多大厂新模型、新功能见 [AI前沿动态](/categories/ai前沿动态/)。
+
+## 其他
+
+- [机器学习平台对比](/posts/machine-learning-platforms-2026/) · [AI 安全工具指南](/posts/ai-security-tools-2026/)
+- [OpenAI 解散机器人团队：通用模型接手](/posts/openai-disbands-robotics-team/)：独立机器人团队解散，通用模型直接开机器人
+
+下面是本分类全部文章，按发布时间倒序排列。
