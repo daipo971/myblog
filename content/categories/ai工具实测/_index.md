@@ -16,6 +16,7 @@ description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评�
 - [ChatGPT 高级使用技巧](/posts/chatgpt-advanced-techniques-2026/)
 - [AI幻觉是什么？AI胡说八道时怎么识破](/posts/ai-hallucination/)：AI编引用、编数字、编日期的原因与5步核查法，办公和学习里只用核对过的结论
 - [AI术语是什么意思？50个常用词一句话讲清](/posts/ai-glossary/)：token、上下文窗口、RAG、Agent、微调等50个高频词分5组讲清，附5对易混词对照与查词三步法
+- [大模型是什么？普通人能懂的解释](/posts/what-is-llm/)：一台逐个预测下一个词的机器——训练三步、为什么会胡说、参数大不等于好用，附五条提问方法
 
 ## 省钱：免费工具与订阅组合
 
