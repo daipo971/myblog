@@ -1,7 +1,7 @@
 ---
 title: "How to Review a Contract with AI: 5 Steps to Understand the Key Clauses Before You Sign"
 date: 2026-12-02T08:30:00+08:00
-lastmod: 2026-12-02T08:30:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 categories: ["AI Tools Hands-On"]
 tags: ["Guide", "AI Office", "Contracts", "ChatGPT"]
