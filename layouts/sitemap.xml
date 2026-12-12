@@ -13,7 +13,7 @@
     {{- range .AllTranslations }}
     <xhtml:link rel="alternate" hreflang="{{ .Language.Params.hreflang | default .Lang }}" href="{{ .Permalink }}"/>
     {{- end }}
-    {{- $xdefault := index (where .AllTranslations "Lang" "en") 0 | default . }}
+    {{- $xdefault := index (where .AllTranslations "Lang" "zh-cn") 0 | default . }}
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ $xdefault.Permalink }}"/>
     {{- end }}
   </url>
