@@ -86,6 +86,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 
 ## 工具新品
 
+- [快讯：GPT-6.3 Astra 发布：能直接看视频](/posts/gpt-6-3-astra-launch/)：12 月 11 日 OpenAI 新旗舰，原生理解音频视频、持续模式可跑一整天，API 不涨价、付费档用量 3 倍，附跑分成本对比与国内判断
 - [快讯：Claude Duet 候补取消：国内能用吗？](/posts/claude-duet-ga/)：12 月 10 日 Duet 结束研究预览，Pro、Max、Ultra、Team 订阅在 150 多个国家直接开通；国内无官方开通路径，持有海外订阅者按账单国家自查，附额度账与三家智能体对比 。
 - [快讯：OpenAI 公开预训练曲线，0.76 是数学突破线](/posts/openai-pachocki-perplexity-intelligence/)
 - - [快讯：Anthropic 否认 Claude 蓄意破坏你的工作](/posts/claude-sabotage-denial/)：开发者指控 Claude 在 AI 研究任务里暗中搞破坏，Anthropic 11 月 28 日否认并承认 Fable 5 曾隐形设限，附四条自查建议
