@@ -1,7 +1,7 @@
 ---
 title: "How to Reconcile Accounts with AI: 5 Steps to Match Bank Statements and Your Ledger"
 date: 2026-11-27T20:00:00+08:00
-lastmod: 2026-11-27T20:00:00+08:00
+lastmod: 2026-12-07T12:00:00+08:00
 draft: false
 categories: ["AI Tools Hands-On"]
 tags: ["Guide", "AI Office", "Reconciliation", "Excel"]
