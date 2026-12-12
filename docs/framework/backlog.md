@@ -84,7 +84,7 @@ slug 是建议，动笔前再查一次重。目标关键词用来防止两篇文
 | G08 | P0 | 教程 | markitdown 教程：一键转 Markdown 喂给 AI | markitdown-guide | markitdown | 已发布（/posts/markitdown-guide/） |
 | G09 | P1 | 教程 | 本地知识库问答：RAGFlow / AnythingLLM 二选一 | ragflow-anythingllm-guide | 本地知识库 | 待写 |
 
-## AI应用场景
+## AI工具实测（S 系列：新手科普与场景指南）
 
 | ID | 优先级 | 类型 | 暂定标题 | slug | 目标关键词 | 状态 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -113,7 +113,9 @@ slug 是建议，动笔前再查一次重。目标关键词用来防止两篇文
 | S23 | P1 | 指南 | 用 AI 审合同：签字前先看懂关键条款 | ai-contract-review | AI 审合同 | 已发布（2026-11-28，/posts/ai-contract-review/；英文版已备好待站长批准） |
 | S24 | P2 | 指南 | 用 AI 整理报销单据：发票识别与汇总 | ai-expense-receipts | AI 报销 | 已发布（2026-12-01，/posts/ai-expense-receipts/；英文版 2026-12-02 已发布） |
 
-## AI前沿动态
+## AI工具实测 / 海外服务通关（F 系列）
+
+注：F04/F05 政策法规类归「海外服务通关」，其余 F 系列归「AI工具实测」。新文分类只用四类：AI工具实测 / 中国与开源模型 / 海外服务通关 / 建站与副业。
 
 | ID | 优先级 | 类型 | 暂定标题 | slug | 目标关键词 | 状态 |
 | --- | --- | --- | --- | --- | --- | --- |
