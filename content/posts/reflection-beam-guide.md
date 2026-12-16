@@ -1,7 +1,7 @@
 ---
 title: "Reflection Beam 模型档案：501B 开源模型的规格、Apache 2.0 许可、跑分与部署门槛"
 date: 2026-10-28T06:30:00+08:00
-lastmod: 2026-12-07T12:00:00+08:00
+lastmod: 2026-12-16T10:00:00+08:00
 draft: false
 categories: ["中国与开源模型"]
 tags: ["档案", "开源模型", "Reflection"]
@@ -169,7 +169,7 @@ Beam 最核心的宣传点是 token 效率：官方称它用约三分之一的�
 
 ## 相关报道
 
-- [Reflection Beam 解析：501B 参数的「西方 DeepSeek」](/posts/reflection-beam-guide/)
+- Reflection Beam 解析：501B 参数的「西方 DeepSeek」
 - [智谱 GLM 模型档案：版本、价格、许可证与国内用法](/posts/glm-guide/)
 - [Kimi 模型档案：K3 到 K3.1 Pro 全版本、价格、开源进度与国内用法](/posts/kimi-guide/)
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)
