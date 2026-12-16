@@ -64,7 +64,7 @@ showtoc: true
 
 2026 年下半年，主动型 Agent 成了大厂的主战场，dot 的位置可以这样看：
 
-- **对 Claude Duet**：Anthropic 10 月发布的 Duet 是研究预览，主打每日简报、全天盯应用、关掉 App 在云端继续干活，和 dot 路线高度重叠。区别在开放节奏：dot 已经下放到 Plus 并带支付钱包，Duet 还在预览阶段。本站当时的分析见 [Claude Duet 发布：主动型 Agent 大战开始了](/posts/2026-10-22-claude-duet-launch/)。
+- **对 Claude Duet**：Anthropic 10 月发布的 Duet 是研究预览，主打每日简报、全天盯应用、关掉 App 在云端继续干活，和 dot 路线高度重叠。区别在开放节奏：dot 已经下放到 Plus 并带支付钱包，Duet 还在预览阶段。本站当时的分析见 [Claude Duet 发布：主动型 Agent 大战开始了](/posts/claude-duet-ga/)。
 - **对自己搭的 Agent**：用 n8n、MCP 工具自己组装的 Agent 免费、可控，但要自己维护、自己兜底。dot 的卖点是开箱即用加官方安全层：云端电脑隔离、密码不暴露给模型、动作自动审查（auto-review）、敏感操作强制请示。本站实测过让云端 AI 操作自己 Windows 电脑的方案，可以对比两种路线的取舍：[Muse 怎么远程控制 Windows 电脑？实测全流程](/posts/muse-windows-mcp-control/)。
 - **对普通聊天**：聊天是问答，dot 是「交付」——它把做完的工作带回来，而不是只给建议。代价是你得先想清楚授权边界，邮箱、日历、钱包接得越多，规则越要设细。
 

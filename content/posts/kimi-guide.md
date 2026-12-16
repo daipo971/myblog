@@ -173,7 +173,7 @@ K3.1 Pro 的三项基础价都比 K3 低三分之一，且百万 token 上下文
 ## 相关报道
 
 - [Kimi K3.1 Pro 发布：编程跑分超 GPT-6，11 月 4 日开源全部权重](/posts/2026-10-24-kimi-k3-1-pro-launch/)
-- [Kimi K3.1 Pro 普通人上手指南：免费入口、会员档位和避坑](/posts/2026-10-27-kimi-k3-1-pro-guide/)
+- [Kimi K3.1 Pro 普通人上手指南：免费入口、会员档位和避坑](/posts/kimi-guide/)
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)
 
 ## 参考来源

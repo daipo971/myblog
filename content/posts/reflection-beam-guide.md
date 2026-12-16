@@ -169,7 +169,7 @@ Beam 最核心的宣传点是 token 效率：官方称它用约三分之一的�
 
 ## 相关报道
 
-- [Reflection Beam 解析：501B 参数的「西方 DeepSeek」](/posts/2026-10-08-reflection-beam-jiexi/)
+- [Reflection Beam 解析：501B 参数的「西方 DeepSeek」](/posts/reflection-beam-guide/)
 - [智谱 GLM 模型档案：版本、价格、许可证与国内用法](/posts/glm-guide/)
 - [Kimi 模型档案：K3 到 K3.1 Pro 全版本、价格、开源进度与国内用法](/posts/kimi-guide/)
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)

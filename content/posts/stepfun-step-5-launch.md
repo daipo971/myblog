@@ -24,7 +24,7 @@ showtoc: true
 - **11 月 30 日**：聚合平台 OpenRouter 上架 `stepfun/step-5`，Artificial Analysis 的 Step 5 评测页同日出现。
 - **12 月 1 日 01:40（UTC，即北京时间 09:40）**：阶跃官方发布帖宣布「Step 5 is now available」，给出首批跑分数据；同日 Step 5 上线编程服务 Command Code 的 GOAT 档位，Qoder 则给出限时上线价 0.18 倍积分（四折）。
 
-阶跃此前已在 9 月 20 日发布 Step 5 Preview，并于 10 月 15 日放出预览版权重。本站当时写过[预览版前瞻](/posts/2026-10-13-step-5-preview/)与[开源复盘](/posts/2026-10-15-step-5-review/)，模型全貌见[阶跃 Step 模型档案](/posts/stepfun-step-guide/)。这次的正式版不是换了个名字的预览版：推理档位、评测成绩和任务成本都有实质变化，下文逐项拆开。
+阶跃此前已在 9 月 20 日发布 Step 5 Preview，并于 10 月 15 日放出预览版权重。本站当时写过[预览版前瞻](/posts/stepfun-step-5-launch/)与[开源复盘](/posts/2026-10-15-step-5-review/)，模型全貌见[阶跃 Step 模型档案](/posts/stepfun-step-guide/)。这次的正式版不是换了个名字的预览版：推理档位、评测成绩和任务成本都有实质变化，下文逐项拆开。
 
 ## 2. Step 5 是什么：规格与五档推理
 
