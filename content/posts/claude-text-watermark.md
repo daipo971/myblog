@@ -79,7 +79,7 @@ Claude 这边还有一条官方脚注值得知道：Opus 4.6、Opus 4.5、Opus 3
 
 面向公众的免费工具 Claude Content Checker 只能检查文件里的 C2PA 凭证，查不了文字水印。所以结论很直接：现阶段没有任何官方渠道能让你把一段文字贴进去、验一验有没有 Claude 水印。网上声称能做这件事的工具，都不是 Anthropic 的能力。学校老师、公司主管以个人身份同样拿不到检测器——教育机构在可申请的组织类型之列，但属私有预览、逐案批准，不是人人可用的查重服务。
 
-补一句行业背景：这不是 Anthropic 一家在动，上一节的四家对照已经说明，推手是同一部欧盟 AI 法案。Anthropic 的其他产品动作，本站收在 [AI前沿动态](/categories/ai前沿动态/) 中心页里，比如 [Claude Duet 发布](/posts/2026-10-22-claude-duet-launch/)一文；账号与政策类变化可对照本站的[《Claude新规12日生效：支付规避、多开、转售明文可封号》](/posts/anthropic-openai-account-policy-update/)一起看。
+补一句行业背景：这不是 Anthropic 一家在动，上一节的四家对照已经说明，推手是同一部欧盟 AI 法案。Anthropic 的其他产品动作，本站收在 [AI前沿动态](/categories/ai前沿动态/) 中心页里，比如 [Claude Duet 发布](/posts/claude-duet-ga/)一文；账号与政策类变化可对照本站的[《Claude新规12日生效：支付规避、多开、转售明文可封号》](/posts/anthropic-openai-account-policy-update/)一起看。
 
 ## 对中国用户意味着什么：把 AI 文字用进工作和学习
 

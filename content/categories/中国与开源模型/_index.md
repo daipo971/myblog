@@ -23,7 +23,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 **Kimi（月之暗面）**
 - [Kimi 模型档案](/posts/kimi-guide/)：全版本、价格、开源进度，先看这页
 - [Kimi K3.1 Pro 发布：跑分与开源时间表](/posts/2026-10-24-kimi-k3-1-pro-launch/)
-- [Kimi K3.1 Pro 普通人上手指南](/posts/2026-10-27-kimi-k3-1-pro-guide/)
+- [Kimi K3.1 Pro 普通人上手指南](/posts/kimi-guide/)
 - [Kimi K3.1 Pro 权重开源了：本地部署完整教学](/posts/kimi-k3-1-pro-local-deploy/)：权重与授权已公开，8 卡集群 vLLM 部署步骤与硬件账）
 
 **MiniMax**
@@ -34,7 +34,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 
 **阶跃 Step**
 - [阶跃 Step 模型档案](/posts/stepfun-step-guide/)
-- [Step 5 Preview 登顶 OpenRouter 趋势榜](/posts/2026-10-13-step-5-preview/)
+- [Step 5 Preview 登顶 OpenRouter 趋势榜](/posts/stepfun-step-5-launch/)
 - [Step 5 开源复盘：协议、量化与成本](/posts/2026-10-15-step-5-review/)
 - [Step 5 正式发布：HungerG 真身与价格用法](/posts/stepfun-step-5-launch/)：12 月 1 日正式版，单价不变、任务成本降 36%，权重未放
 - [Step 5 升 $60 档：OpenCode Go 值不值](/posts/step5-opencode-go-promo/)：12 月 7 日限时活动，10 美元换 60 美元计量用量，12 月 22 日零时结束
@@ -71,7 +71,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 ## 海外对标与开源格局
 
 - [Reflection Beam 模型档案](/posts/reflection-beam-guide/)
-- [Reflection Beam 解析：501B 的「西方 DeepSeek」](/posts/2026-10-08-reflection-beam-jiexi/)
+- [Reflection Beam 解析：501B 的「西方 DeepSeek」](/posts/reflection-beam-guide/)
 - [Beam 开源：Apache 2.0 许可证意味着什么](/posts/2026-10-18-reflection-beam/)
 
 ## 相关支柱

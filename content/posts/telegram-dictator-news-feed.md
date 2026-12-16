@@ -43,7 +43,7 @@ Dictator 是这场发布会的技术主角：一个**跑在 Mac 本地的 AI 助
 2. **隔离运行**。据官方 GitHub 仓库，Dictator 在 Mac 上的隔离 Linux 虚拟机里运行 Hermes Agent，模型密钥不进虚拟机、由应用代理注入；控制 Mac 的动作需要你授权。
 3. **已开源**。仓库 TelegramMessenger/Dictator 已公开（12 月 1 日建仓），目前没有发布版，需要在 telegrammacos 代码里自己编译运行，属于早期尝鲜阶段。
 
-和前一天本站写的 [ChatGPT dot](/posts/chatgpt-dots-plus-rollout/) 对比很有意思：dot 是云端常驻、主动找活干；Dictator 是本地运行、语音指挥、模型自选。一个拼「替你盯着」，一个拼「听你的话」。再加上 10 月 Anthropic 的 [Claude Duet](/posts/2026-10-22-claude-duet-launch/)，主动型助理的竞争已经从聊天框打到了操作系统层。想系统了解这类助理的分类和选型，可以看 [AI Agent 完全指南](/posts/ai-agent-complete-guide-2026/)。
+和前一天本站写的 [ChatGPT dot](/posts/chatgpt-dots-plus-rollout/) 对比很有意思：dot 是云端常驻、主动找活干；Dictator 是本地运行、语音指挥、模型自选。一个拼「替你盯着」，一个拼「听你的话」。再加上 10 月 Anthropic 的 [Claude Duet](/posts/claude-duet-ga/)，主动型助理的竞争已经从聊天框打到了操作系统层。想系统了解这类助理的分类和选型，可以看 [AI Agent 完全指南](/posts/ai-agent-complete-guide-2026/)。
 
 ## 翻译与语音：100 多种语言自动翻
 

@@ -1,7 +1,7 @@
 ---
 title: "阶跃 Step 5 发布：HungerG 真身与价格用法"
 date: 2026-12-02T09:36:00+08:00
-lastmod: 2026-12-08T09:40:00+08:00
+lastmod: 2026-12-16T10:00:00+08:00
 draft: false
 categories: ["中国与开源模型"]
 tags: ["快讯", "国产大模型", "AI编程", "阶跃星辰"]
@@ -24,7 +24,9 @@ showtoc: true
 - **11 月 30 日**：聚合平台 OpenRouter 上架 `stepfun/step-5`，Artificial Analysis 的 Step 5 评测页同日出现。
 - **12 月 1 日 01:40（UTC，即北京时间 09:40）**：阶跃官方发布帖宣布「Step 5 is now available」，给出首批跑分数据；同日 Step 5 上线编程服务 Command Code 的 GOAT 档位，Qoder 则给出限时上线价 0.18 倍积分（四折）。
 
-阶跃此前已在 9 月 20 日发布 Step 5 Preview，并于 10 月 15 日放出预览版权重。本站当时写过[预览版前瞻](/posts/2026-10-13-step-5-preview/)与[开源复盘](/posts/2026-10-15-step-5-review/)，模型全貌见[阶跃 Step 模型档案](/posts/stepfun-step-guide/)。这次的正式版不是换了个名字的预览版：推理档位、评测成绩和任务成本都有实质变化，下文逐项拆开。
+阶跃此前已在 9 月 20 日发布 Step 5 Preview，并于 10 月 15 日放出预览版权重。本站当时写过预览版前瞻与[开源复盘](/posts/2026-10-15-step-5-review/)，模型全貌见[阶跃 Step 模型档案](/posts/stepfun-step-guide/)。这次的正式版不是换了个名字的预览版：推理档位、评测成绩和任务成本都有实质变化，下文逐项拆开。
+
+预览期还有几组官方真实任务实验值得留档（均为阶跃官方公布、未经本站复现）：StepCodeBench 覆盖 553 个独立代码仓库、9 类任务、33 种编程语言；GPU Kernel 优化实验连续运行约 22 小时，把指定任务峰值性能优化到 508 TFLOPS；后训练实验让 Qwen3-30B-A3B 在 AIME24 上的准确率从 53.3% 提升到 60%；ESP32 实机演示连续执行超过 3 小时，把一块 ESP32-S3 开发板改造成支持蓝牙按键和语音输入的 Vibe Coding 键盘。2026 年 10 月 10 日，预览版曾登顶 OpenRouter Trending 榜、日榜全球第二，这是正式版发布前开发者真实用量的早期信号。
 
 ## 2. Step 5 是什么：规格与五档推理
 

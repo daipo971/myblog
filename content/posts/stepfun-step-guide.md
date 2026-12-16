@@ -140,7 +140,7 @@ HungerG 的免费盲测期已于 11 月 30 日结束。可以走阶跃开放平�
 
 - [阶跃 Step 5 发布：HungerG 真身与价格用法](/posts/stepfun-step-5-launch/)
 - [Step 5 升 $60 档：OpenCode Go 值不值](/posts/step5-opencode-go-promo/)
-- [开源倒计时：Step 5 Preview 登顶 OpenRouter 趋势榜](/posts/2026-10-13-step-5-preview/)
+- [开源倒计时：Step 5 Preview 登顶 OpenRouter 趋势榜](/posts/stepfun-step-5-launch/)
 - [Step 5 开源复盘：协议改了、量化来了，「1/8 成本」经不经得起算](/posts/2026-10-15-step-5-review/)
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)
 

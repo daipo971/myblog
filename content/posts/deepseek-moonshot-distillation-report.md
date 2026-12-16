@@ -48,5 +48,5 @@ The Information 称（路透转引，援引直接知情人士）：月之暗面�
 
 - [AI前沿动态](/categories/ai前沿动态/)：本分类全部文章。
 - [Kimi K3.1 Pro 发布快讯](/posts/2026-10-24-kimi-k3-1-pro-launch/)
-- [Kimi K3.1 Pro 保姆级上手指南](/posts/2026-10-27-kimi-k3-1-pro-guide/)
+- [Kimi K3.1 Pro 保姆级上手指南](/posts/kimi-guide/)
 - [DeepSeek V4.1 Flash 1017 发布](/posts/2026-10-18-deepseek-v41-flash/)
