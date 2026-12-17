@@ -86,6 +86,8 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 - [Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)：PDF、文档、表格、幻灯片生成后直接在对话里改
 - [年终总结怎么写？用 AI 5 步从流水账到述职汇报](/posts/ai-year-end-summary/)：先把全年周报拼成素材库，再按成果线逐条写背景、做法、结果，附三个可复制提示词和述职追问预判
 - [公司文件不敢传AI？免费本地办公套件LynxOffice](/posts/lynxoffice-guide/)
+- [Keynote能让AI直接改吗？WorkBuddy已接入](/posts/workbuddy-iwork-guide/)：腾讯WorkBuddy经苹果MCP直改Keynote/Pages/Numbers原文件，四条开通门槛与不能做的事逐项核对，附与Canva Cora的分工对比
+- 
 
 ## 工具新品
 
