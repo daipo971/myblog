@@ -19,6 +19,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [六款中国模型被指用禁运芯片](/posts/blackwell-fingerprint-chinese-models/)：前 OpenAI 研究员的权重指纹报告，未证实违法，四家公司未回应
 - [LobsterAI 3.0 怎么用？手机能远程给电脑派活](/posts/lobsterai-3-guide/)：国产 DeepSeek Harness 引擎，手机 App 远程给电脑派活，国内可直接下载的本地办公智能体。
 - [AI操作电脑哪家国内能用？DeepSeek先行](/posts/deepseek-v41-flash-computer-use/)：12 月 14 日三家同日发，DeepSeek 1214 版 MIT 开源、Windows 与 Mac 都能接，Skydive 与 Gemini Agent 的门槛对照。
+- DeepSeek 语音助手已上线（2026-12-18 核对，媒体转述）：App 内可直接语音陪聊、查信息、帮写帮分析，四种音色（贝壳、白浪、海星、暗潮）带「智能搜索」开关；iOS 接入灵动岛与实时活动，安卓接入荣耀灵动胶囊、小米超级岛，锁屏可挂断和静音。更新 App 后在对话页找语音入口，本站未实测，入口位置以你手机界面为准；来源：[IT之家实测](https://www.ithome.com/1/043/783.htm)。上手先看[DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)。
 
 **Kimi（月之暗面）**
 - [Kimi 模型档案](/posts/kimi-guide/)：全版本、价格、开源进度，先看这页
@@ -69,6 +70,8 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [Seedance 在即梦里怎么用](/posts/2026-10-14-seedance/)
 
 ## 海外对标与开源格局
+
+- Mistral 5 Nano／Flash 预览已发布（2026-12-17，官方说明）：与 NVIDIA 联合预训练的开源权重 MoE，Nano 95B、激活约 7B，单张 Hopper GPU 可跑；Flash 422B、激活 24B，官方称对标 DeepSeek、GLM、Qwen 最新模型，AA 智能指数 40.4 为官方转述，本站未实测。预览 API 价 Flash 输入 0.21 美元、输出 0.60 美元／百万 token，Nano 为其半价（2026-12-18 核对）；许可证为修正版 MIT，模型托管商与大企业商用需另行授权，权重在 Hugging Face，国内下载与 API 付款未核实。来源：[Mistral 官方](https://mistral.ai/news/mistral-5/)、[SiliconANGLE](https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/)。本地跑开源模型先看[本机运行大模型完整指南](/posts/ai-local-llm-guide-2026/)。
 
 - [Reflection Beam 模型档案](/posts/reflection-beam-guide/)
 - [Reflection Beam 解析：501B 的「西方 DeepSeek」](/posts/reflection-beam-guide/)
