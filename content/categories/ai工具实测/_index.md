@@ -91,7 +91,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 ## 工具新品
 
 - Seedance 2.6 已发布、本周上线（2026-12-17 核对）：字节火山引擎 12 月 16 日 FORCE 大会发布旗舰版与 Flash 版，官方称相比 2.5 在基础表现、创意发挥、参考一致性及编辑/延长上有进步（厂商自述、无独立实测）；计划本周上线，API 只说「即将上线」、未给日期与定价，网上「单次 45 秒、70 个参考素材」说法与一期规格报道不一致，先别按这个参数充值或改代码。今天要出片先看[AI 视频生成横评](/posts/ai-video-generation-comparison-2026/)与[让 Claude 当导演：AI 视频省钱工作流全拆解](/posts/ai-video-workflow-claude-seedance/)；来源：[IT之家](https://www.ithome.com/1/042/950.htm)、[爱范儿](https://www.ifanr.com/1701883)。
-- 国行 Apple 智能已正式上线（2026-12-15 苹果中国新闻稿核对）：随 iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3 推出首批功能，Siri、写作工具与视觉智能可接入阿里千问；本次不含 Siri AI。支持 iPhone 15 Pro、iPhone 16 及后续等机型，Siri 与设备语言须为英文或简体中文。升级前先看[国行 Apple Intelligence 准备清单](/posts/2026-10-20-apple-ai-prep-checklist/)与[通义千问 Qwen 模型档案](/posts/qwen-guide/)；官方说明见[Apple 中国新闻稿](https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/)。
+- 国行 Apple 智能已正式上线（2026-12-15 苹果中国新闻稿核对）：随 iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3 推出首批功能，Siri、写作工具与视觉智能可接入阿里千问；本次不含 Siri AI。支持 iPhone 15 Pro、iPhone 16 及后续等机型，Siri 与设备语言须为英文或简体中文。升级前先看[国行 Apple 智能怎么开？千问接入、Siri AI 没来](/posts/2026-10-20-apple-ai-prep-checklist/)与[通义千问 Qwen 模型档案](/posts/qwen-guide/)；官方说明见[Apple 中国新闻稿](https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/)（旧文已于 2026-12-18 大更新，本站未真机实测）。
 - [快讯：GPT-6.3 Astra 发布：能直接看视频](/posts/gpt-6-3-astra-launch/)：12 月 11 日 OpenAI 新旗舰，原生理解音频视频、持续模式可跑一整天，API 不涨价、付费档用量 3 倍，附跑分成本对比与国内判断
 - [快讯：Claude Duet 候补取消：国内能用吗？](/posts/claude-duet-ga/)：12 月 10 日 Duet 结束研究预览，Pro、Max、Ultra、Team 订阅在 150 多个国家直接开通；国内无官方开通路径，持有海外订阅者按账单国家自查，附额度账与三家智能体对比 。
 - [快讯：OpenAI 公开预训练曲线，0.76 是数学突破线](/posts/openai-pachocki-perplexity-intelligence/)
