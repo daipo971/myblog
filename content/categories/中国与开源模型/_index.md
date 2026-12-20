@@ -71,6 +71,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 
 ## 海外对标与开源格局
 
+- Meta Muse Glimmer 1.5 已开源（2026-12-20 核对官方模型卡）：Meta 12 月 18 日发布约 29.6B 参数的稠密多模态模型，Apache 2.0 权重在 Hugging Face，含 BF16 与 INT4／NVFP4 两种 4-bit 量化版，官方称 4-bit 版面向 24／32GB 消费级硬件本地部署，上下文超过 100 万 token；跑分主要为 Meta 自报（官方说明），本站未实测，国内下载未核实。本地跑开源模型先看[本地运行大模型教程：Ollama 和 LM Studio 离线用 AI](/posts/ai-local-llm-guide-2026/)。来源：[Meta 官方模型卡](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)。
 - Mistral 5 Nano／Flash 预览已发布（2026-12-17，官方说明）：与 NVIDIA 联合预训练的开源权重 MoE，Nano 95B、激活约 7B，单张 Hopper GPU 可跑；Flash 422B、激活 24B，官方称对标 DeepSeek、GLM、Qwen 最新模型，AA 智能指数 40.4 为官方转述，本站未实测。预览 API 价 Flash 输入 0.21 美元、输出 0.60 美元／百万 token，Nano 为其半价（2026-12-18 核对）；许可证为修正版 MIT，模型托管商与大企业商用需另行授权，权重在 Hugging Face，国内下载与 API 付款未核实。来源：[Mistral 官方](https://mistral.ai/news/mistral-5/)、[SiliconANGLE](https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/)。本地跑开源模型先看[本机运行大模型完整指南](/posts/ai-local-llm-guide-2026/)。
 
 - [Reflection Beam 模型档案](/posts/reflection-beam-guide/)
