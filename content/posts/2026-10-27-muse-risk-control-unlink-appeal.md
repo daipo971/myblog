@@ -137,6 +137,5 @@ Muse 目前没有在中国大陆开放。想了解更多情况，参见 [Muse �
 
 ## 相关阅读
 
-- [Muse 能聊成人话题、真人发帖却被删：Meta 这次的双标争议是怎么来的](/posts/2026-10-27-muse-nsfw-controversy/)
 - [ChatGPT、Claude、Gemini 国内怎么开通：账号、支付、网络、防封四关总纲](/posts/chatgpt-claude-gemini-china-access-guide/)
 - 更多「海外服务通关」文章：[/categories/海外服务通关/](/categories/海外服务通关/)
