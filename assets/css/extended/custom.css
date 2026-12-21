@@ -148,23 +148,7 @@ body {
   color: #1557b0;
 }
 
-.home-info .shop-float-card {
-  border: 1px solid #f9ab00;
-  border-left: 5px solid #f9ab00;
-  background: #ffffff;
-}
-
-.home-info .shop-float-card:hover {
-  border-color: #f9ab00;
-  box-shadow: 0 8px 24px rgba(249, 171, 0, 0.22);
-}
-
-.home-info .shop-float-title {
-  color: #b06000;
-}
-
-[data-theme="dark"] .home-info .home-contact-card,
-[data-theme="dark"] .home-info .shop-float-card {
+[data-theme="dark"] .home-info .home-contact-card {
   background: var(--entry);
   color: var(--content);
 }

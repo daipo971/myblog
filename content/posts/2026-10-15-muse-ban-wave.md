@@ -123,5 +123,4 @@ Thank you.
 ## 相关阅读
 
 - [Muse 风控「已解除关联」怎么申诉：6 步工单和防风控清单](/posts/2026-10-27-muse-risk-control-unlink-appeal/)
-- [Muse 能聊成人话题、真人发帖却被删：Meta 这次的双标争议是怎么来的](/posts/2026-10-27-muse-nsfw-controversy/)
 - 更多「海外服务通关」文章：[/categories/海外服务通关/](/categories/海外服务通关/)
