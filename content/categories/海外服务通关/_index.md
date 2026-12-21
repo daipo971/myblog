@@ -47,7 +47,6 @@ description: "国内用户开通和使用海外 AI 服务的完整指南：美�
 - [OpenAI 新规 11 月 20 日生效：中转网关须先获批](/posts/openai-usage-policy-intermediary-approval/)：模型中转与网关服务须经 OpenAI 事先审批，普通用户与自用 API 应用不受影响
 - [BIS 新规 11 月 19 日生效：新加坡等五国先进芯片须持证](/posts/bis-remote-access-advanced-chips-rule/)：全球数据中心向 D:5 集团企业提供超 1200 万 TPP 算力须许可，新加坡政府称已与美方谈妥推进可信准入
 - [八大巨头联署后量子迁移，Chrome 定下证书期限](/posts/nist-post-quantum-migration-push/)
-- [Muse 成人内容双标争议](/posts/2026-10-27-muse-nsfw-controversy/)
 - [用 Antigravity 会封谷歌账号吗？谷歌新规说清了](/posts/google-antigravity-terms-update/)
 
 ## 常见故障
@@ -55,6 +54,5 @@ description: "国内用户开通和使用海外 AI 服务的完整指南：美�
 - [ChatGPT 网页端「Model not found」的原因和解法](/posts/2026-10-16-chatgpt-model-not-found/)
 - [注册 Claude 提示手机号已被使用怎么办](/posts/claude-phone-number-already-used/)：一个号码最多验证 3 个账号，超限就报这个错；解绑旧账号、号码类型清单、收不到验证码的处理都在这篇
 
-不想自己折腾账号和支付，也可以看看 [欣淇AI网商城](https://shop.xinqai.com) 的会员代充服务。
 
 下面是本分类全部文章，按发布时间倒序排列。
