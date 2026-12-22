@@ -151,7 +151,7 @@ K3.1 Pro 的三项基础价都比 K3 低三分之一，且百万 token 上下文
 ## 和其他国产模型怎么选
 
 - 要效果、写代码、处理长文档、跑长程 Agent：选 Kimi K3.1 Pro。官方模型卡的对照表里，它在 Terminal-Bench 4.0（65.7）和 SWE-Marathon（51.7）上明显领先 DeepSeek-V4.1-Flash-1017（42.3 / 40.0）与 GLM-5.3（41.8 / 42.5），OfficeQA Pro v2 也是同表最高；但 DeepSWE v1.1 上 DeepSeek 的 Flash 版 77.0 反超 K3.1 Pro 的 75.5，说明「谁更强」取决于任务类型，长程多步任务是 Kimi 的主场，单点编码任务未必。
-- 要便宜、要快、高频调用：看 [MiniMax 模型档案](/posts/minimax-guide/) 或 [DeepSeek 模型档案](/posts/deepseek-complete-guide-2026/) 里的 Flash 类型号，价格和速度通常更适合高频简单任务。
+- 要便宜、要快、高频调用：看 [MiniMax M4 发布](/posts/minimax-m4-launch/) 或 [DeepSeek 模型档案](/posts/deepseek-complete-guide-2026/) 里的 Flash 类型号，价格和速度通常更适合高频简单任务。
 - 要长周期 Agent 任务的性价比：看 [阶跃 Step 模型档案](/posts/stepfun-step-guide/)。
 
 选型的通用原则：先按任务分工——复杂、长程、低频的任务用旗舰，高频、简单、批量的任务用 Flash 类；再用同一套自己的测试题在两边各跑一遍，比较「每任务成功成本」而不是每 token 价格。旗舰模型单价高但一次做对，往往比便宜模型重试三次更省。

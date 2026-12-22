@@ -99,7 +99,7 @@ showtoc: true
 
 - [Kimi 模型档案](/posts/kimi-guide/)：K3.1 Pro 编程成绩接近 Claude Opus 5.5，网页和 App 直接用。
 - [DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)：免费，API 便宜。
-- [MiniMax 模型档案](/posts/minimax-guide/)：便宜快速，适合做应用。
+- [MiniMax M4 发布](/posts/minimax-m4-launch/)：国产旗舰，国内 API 直达。
 
 更多见 [中国与开源模型](/categories/中国与开源模型/)。
 

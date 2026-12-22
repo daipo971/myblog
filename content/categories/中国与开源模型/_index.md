@@ -28,9 +28,6 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [Kimi K3.1 Pro 权重开源了：本地部署完整教学](/posts/kimi-k3-1-pro-local-deploy/)：权重与授权已公开，8 卡集群 vLLM 部署步骤与硬件账）
 
 **MiniMax**
-- [MiniMax 模型档案](/posts/minimax-guide/)
-- [MiniMax M3.1 Flash 发布：价格和短板](/posts/2026-10-21-minimax-m3-1-flash/)
-- [MiniMax M3.1 Flash 权重放出：许可证解读](/posts/2026-10-23-minimax-m3-1-weights/)
 - [MiniMax M4 发布：2.74 万亿参数登陆国产芯片](/posts/minimax-m4-launch/)
 
 **阶跃 Step**
@@ -49,7 +46,6 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [百度 ERNIE 5.5 Flash 权重开源了](/posts/ernie-5-5-flash-preview-open-weights/)：280B 总参数、每 token 激活 14B、100 万上下文，Apache 2.0 协议，11 月 24 日上架 Hugging Face 与 ModelScope
 
 **美团 LongCat**
-- [LongCat-2.5 发布：万亿参数的长程 Agent 模型](/posts/longcat-2-5-launch/)
 - [LongCat-2.5 权重开源：1.6 万亿参数能下载，3.56TB 却拦住大多数人](/posts/longcat-2-5-open-weights/)：MIT 可商用，终端编码榜 88.4 分，BF16 约 3.56TB、示例部署 194 块国产加速器
 
 **通义千问 Qwen**

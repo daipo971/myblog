@@ -85,7 +85,6 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 - [AI 翻译工具横评](/posts/ai-translation-tools-comparison-2026/)
 - [AI 笔记软件对比](/posts/ai-note-taking-comparison-2026/) · [AI PDF 工具](/posts/ai-pdf-tools-comparison-2026/)
 - [AI 生成 PPT](/posts/ai-presentation-tools-2026/) · [AI 数据分析](/posts/ai-data-analysis-tools-2026/)
-- [Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)：PDF、文档、表格、幻灯片生成后直接在对话里改
 - [年终总结怎么写？用 AI 5 步从流水账到述职汇报](/posts/ai-year-end-summary/)：先把全年周报拼成素材库，再按成果线逐条写背景、做法、结果，附三个可复制提示词和述职追问预判
 - [公司文件不敢传AI？免费本地办公套件LynxOffice](/posts/lynxoffice-guide/)
 - [Keynote能让AI直接改吗？WorkBuddy已接入](/posts/workbuddy-iwork-guide/)：腾讯WorkBuddy经苹果MCP直改Keynote/Pages/Numbers原文件，四条开通门槛与不能做的事逐项核对，附与Canva Cora的分工对比
@@ -107,7 +106,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
   - [Gemini 4 Live 发布：0.39 秒开口，价没涨](/posts/gemini-4-live-launch/)：首音延迟 0.39 秒、任务准确率 79.6%，同传版 70+ 语言 1.83 秒启动；价格与上一代相同，附国内可用性口径与 Qwen 对比
 - [英伟达财报超预期：营收1158亿美元，董事会不让黄仁勋回任](/posts/nvidia-q3-fy2027-earnings-results/)：Q3营收1158亿美元、同比增103%，Q4指引1300亿美元，董事会明确不让黄仁勋回任
 - [GPT-6.2 Astra 与 Sol 发布：旗舰降价两成，独立评测排第二](/posts/gpt-6-2-astra-sol-launch/)：Astra API 降价 20%、综合指数 62 分，Sol 价格不变、能力接近 Astra，附入口、价格与选型建议
-- [Manus Cue](/posts/2026-10-14-manus-cue/) · [HeyGen 语音模型](/posts/2026-10-14-heygen-voice/)
+- [HeyGen 语音模型](/posts/2026-10-14-heygen-voice/)
 - 更多大厂新模型、新功能见 [AI前沿动态](/categories/ai前沿动态/)。
 
 ## 其他

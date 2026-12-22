@@ -1,7 +1,7 @@
 ---
 title: "Gemini 完全指南：版本、会员、功能一览"
 date: 2026-11-17T09:30:00+08:00
-lastmod: 2026-11-19T10:00:00+08:00
+lastmod: 2026-12-22T10:52:00+08:00
 draft: false
 categories: ["AI工具实测"]
 tags: ["指南", "AI入门", "Gemini", "Google"]
@@ -145,7 +145,7 @@ Batch API 在标准价基础上便宜 50%。Argon 与 Carbon 的上下文缓存�
 
 ### 步骤五：把 Gemini 接进日常工作流
 
-几个不用折腾的接入点，都是 Pro 及以上权益：Gmail 与 Docs 里直接叫 Gemini 帮你写邮件、改稿子；聊天里生成文件后直接在对话里改，不用下载再上传，细节见本站 [Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)；NotebookLM 做资料研读；Flow 做短视频。先把一个场景跑顺，再扩到下一个，不要一次全开。
+几个不用折腾的接入点，都是 Pro 及以上权益：Gmail 与 Docs 里直接叫 Gemini 帮你写邮件、改稿子；聊天里生成文件后直接在对话里改，不用下载再上传（全屏自己改、划词让它改、整篇让它修三种改法；注意只有 PDF 在手机和网页两边都能改，Docs、表格、幻灯片等其余格式目前只有网页版，本站未实测）；NotebookLM 做资料研读；Flow 做短视频。先把一个场景跑顺，再扩到下一个，不要一次全开。
 
 ## 4. 工业级避坑守则
 
@@ -177,7 +177,7 @@ Gemini 的官网与 App 在中国大陆无法直接访问，订阅的地区与�
 
 Gemini 在 2026 年 11 月从三模型扩到四模型：Hydrogen 管快、Neon 管复杂任务的快速完成、Argon 管日常主力、Carbon 管最难的题。普通用户的行动路径很清晰：先用免费版一周，确认需求；不够用就上 19.99 美元的 AI Pro，拿到 Neon、Argon 与全套 Google 生态权益；只有每天高强度使用、确实需要 Carbon 与 Deep Think 时，再考虑 Ultra。开发者的路径也清晰：先领 API 免费额度跑通 Hydrogen，Argon 与 Carbon 按 12 月涨价后的价格做预算，复杂任务可以试 Neon（11 月 30 日前按 3/15 美元算，12 月 1 日后它比 Carbon 便宜 25%），判题类任务单独评估 Decisions API。
 
-本文是 Gemini 的档案页，官方改动后会更新。相关阅读：[Gemini 4 Neon 发布：快而强的中间档](/posts/gemini-4-neon-launch/)、[ChatGPT 完全指南](/posts/chatgpt-guide/)、[Claude 入门完整指南](/posts/claude-guide/)、[Gemini Decisions API 实测](/posts/gemini-decisions-api-hands-on/)、[Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)、[ChatGPT、Claude、Gemini 国内开通总纲](/posts/chatgpt-claude-gemini-china-access-guide/)，更多工具评测见 [AI工具实测](/categories/ai工具实测/) 中心页。
+本文是 Gemini 的档案页，官方改动后会更新。相关阅读：[Gemini 4 Neon 发布：快而强的中间档](/posts/gemini-4-neon-launch/)、[ChatGPT 完全指南](/posts/chatgpt-guide/)、[Claude 入门完整指南](/posts/claude-guide/)、[Gemini Decisions API 实测](/posts/gemini-decisions-api-hands-on/)、[ChatGPT、Claude、Gemini 国内开通总纲](/posts/chatgpt-claude-gemini-china-access-guide/)，更多工具评测见 [AI工具实测](/categories/ai工具实测/) 中心页。
 
 ## 常见问题
 

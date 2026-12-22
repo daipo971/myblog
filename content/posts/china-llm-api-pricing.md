@@ -127,7 +127,7 @@ App 是厂商获客的产品，成本由厂商补贴；API 是卖给开发者的
 - [智谱 BigModel 官方定价页](https://open.bigmodel.cn/pricing)（动态渲染页，GLM-5.4 价格经 12 月 19 日多源交叉核对，媒体转述）
 - [火山方舟模型价格](https://www.volcengine.com/docs/82379/1544106)（豆包 Seed 各档，12 月 17 日核对口径，媒体转述）
 - 混元 Hy4 价格：腾讯云 TokenHub 定价（经第三方转载核对，与本站 [Hy4 发布快讯](/posts/hunyuan-hy4-launch/) 一致）
-- 其余厂商价格引自本站 2026 年 10 月 31 日至 11 月 5 日核对过的各模型档案页：[DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)、[Kimi 模型档案](/posts/kimi-guide/)、[通义千问 Qwen 模型档案](/posts/qwen-guide/)、[智谱 GLM 模型档案](/posts/glm-guide/)、[豆包大模型档案](/posts/doubao-guide/)、[MiniMax 模型档案](/posts/minimax-guide/)、[阶跃 Step 模型档案](/posts/stepfun-step-guide/)
+- 其余厂商价格引自本站 2026 年 10 月 31 日至 11 月 5 日核对过的各模型档案页：[DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)、[Kimi 模型档案](/posts/kimi-guide/)、[通义千问 Qwen 模型档案](/posts/qwen-guide/)、[智谱 GLM 模型档案](/posts/glm-guide/)、[豆包大模型档案](/posts/doubao-guide/)、[MiniMax M4 发布](/posts/minimax-m4-launch/)、[阶跃 Step 模型档案](/posts/stepfun-step-guide/)
 
 ## 更新记录
 

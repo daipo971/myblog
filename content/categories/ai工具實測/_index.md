@@ -72,7 +72,6 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 - [AI 生成 PPT](/posts/ai-presentation-tools-2026/) · [AI 数据分析](/posts/ai-data-analysis-tools-2026/)
 - [怎么用 AI 处理 Excel：公式、清洗、图表全攻略](/posts/ai-excel/)：不用背函数，让 AI 写公式、洗数据、画图表，附三套能直接复制的提示词模板
 - [用 AI 做 PPT 的完整流程：从大纲到能汇报的成稿](/posts/ai-ppt-workflow/)：先定结论再出大纲，五步走完出能汇报的成稿，附工作汇报、学术答辩、对外路演三套打法与可直接抄的提示词
-- [Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)：PDF、文档、表格、幻灯片生成后直接在对话里改
 - [用 AI 審合同：签字前 5 步看懂关键条款](/posts/ai-contract-review/)：按民法典清单逐条拆解，劳动合同、租房合同、服务合同三类要点全覆盖，附三个能直接复制的提示词模板
 - [用 AI 整理报销单据：发票识别到汇总 5 步](/posts/ai-expense-receipts/)：拍照或上传电子发票，让 AI 提取字段、汇总成表，附查验真伪流程与三个提示词模板
 
@@ -85,7 +84,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
   - [Gemini 4 Neon 发布：快而强的中间档](/posts/gemini-4-neon-launch/)：Gemini 4 家族第四个模型，输入 3 美元、综合指数 61 分排第三，11 月 30 日后比涨价的 Carbon 便宜 25%
 - [英伟达财报超预期：营收1158亿美元，董事会不让黄仁勋回任](/posts/nvidia-q3-fy2027-earnings-results/)：Q3营收1158亿美元、同比增103%，Q4指引1300亿美元，董事会明确不让黄仁勋回任
 - [GPT-6.2 Astra 与 Sol 发布：旗舰降价两成，独立评测排第二](/posts/gpt-6-2-astra-sol-launch/)：Astra API 降价 20%、综合指数 62 分，Sol 价格不变、能力接近 Astra，附入口、价格与选型建议
-- [Manus Cue](/posts/2026-10-14-manus-cue/) · [HeyGen 语音模型](/posts/2026-10-14-heygen-voice/)
+- [HeyGen 语音模型](/posts/2026-10-14-heygen-voice/)
 - 更多大厂新模型、新功能见 [AI前沿动态](/categories/ai前沿动态/)。
 
 ## 其他

@@ -30,7 +30,7 @@ description: "零成本搭建个人网站、选 VPS、用 Cloudflare 托管、�
 ## 开发者进阶
 
 - [实战：AI + GitHub Actions 做信息聚合站](/posts/2026-10-07-plague-aggregator/)
-- [LLM 应用后端开发](/posts/llm-backend-engineering-2026/) · [高并发系统设计](/posts/high-concurrency-system-design-2026/) · [Rust 编程路线图](/posts/rust-programming-complete-guide-2026/)
+- [LLM 应用后端开发](/posts/llm-backend-engineering-2026/) · [高并发系统设计](/posts/high-concurrency-system-design-2026/)
 - [AI 模型优化技术总览](/posts/ai-model-optimization-2026/) · [AI 模型量化指南](/posts/ai-model-quantization-guide/)
 
 下面是本分类全部文章，按发布时间倒序排列。

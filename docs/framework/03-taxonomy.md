@@ -52,7 +52,7 @@
 | --- | --- | --- |
 | DeepSeek | deepseek-complete-guide-2026（旧网址保留） | 已有 |
 | Kimi | kimi-guide | 已有 |
-| MiniMax | minimax-guide | 已有 |
+| MiniMax | minimax-m4-launch 等 | 档案页已删（2026-12-22 薄页清理） |
 | 阶跃 Step | stepfun-step-guide | 已有 |
 | Reflection Beam | reflection-beam-guide | 已有 |
 | 通义千问 Qwen | qwen-guide | 待写 |
