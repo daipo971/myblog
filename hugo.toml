@@ -185,6 +185,11 @@ enableRobotsTXT = true
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
+  # AdSense/GSC 整改（2026-12-22）：标签/分类/栏目页不再输出 RSS，
+  # 只保留主站与英文版首页订阅源，避免数百个重复 feed 被抓取收录。
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
 
 [sitemap]
   changeFreq = "weekly"
