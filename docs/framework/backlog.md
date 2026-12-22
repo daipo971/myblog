@@ -23,7 +23,7 @@ slug 是建议，动笔前再查一次重。目标关键词用来防止两篇文
 | C11 | P1 | 教程 | Ollama 本地部署大模型教程 | ollama-tutorial | Ollama 教程 | 更新旧文（ai-local-llm-guide-2026 视情况拆分） |
 | C12 | P1 | 指南 | 本地跑大模型需要什么配置：显卡与内存选购 | local-llm-hardware | 本地部署 显卡 配置 | 待写 |
 | C13 | P2 | 档案 | 文心一言档案 | ernie-guide | 文心一言 | 待写 |
-| C14 | P2 | 档案 | 海螺 AI / MiniMax 视频档案（并入 minimax-guide 或单独） | — | 海螺 AI | 待定 |
+| C14 | P2 | 档案 | 海螺 AI / MiniMax 视频档案（单独，minimax-guide 已删） | — | 海螺 AI | 待定 |
 | C15 | P2 | 指南 | 中国 AI 公司图谱 | china-ai-companies-map | 中国 AI 公司 | 待写 |
 
 ## AI工具实测
