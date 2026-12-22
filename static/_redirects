@@ -50,5 +50,14 @@
 /en/posts/2026-10-27-kimi-k3-1-pro-guide /posts/kimi-guide/ 301
 /posts/2026-10-27-muse-nsfw-controversy/ /posts/2026-10-15-muse-ban-wave/ 301
 /posts/2026-10-27-muse-nsfw-controversy /posts/2026-10-15-muse-ban-wave/ 301
-
-
+# 2026-12-22 删除 5 篇 <1500 汉字薄页（AdSense 整改）
+/posts/minimax-guide/ /posts/minimax-m4-launch/ 301
+/posts/minimax-guide /posts/minimax-m4-launch/ 301
+/posts/2026-10-14-manus-cue/ /posts/ai-agent-complete-guide-2026/ 301
+/posts/2026-10-14-manus-cue /posts/ai-agent-complete-guide-2026/ 301
+/posts/gemini-edit-files-in-chat/ /posts/gemini-guide/ 301
+/posts/gemini-edit-files-in-chat /posts/gemini-guide/ 301
+/posts/longcat-2-5-launch/ /posts/longcat-2-5-open-weights/ 301
+/posts/longcat-2-5-launch /posts/longcat-2-5-open-weights/ 301
+/posts/rust-programming-complete-guide-2026/ /posts/llm-backend-engineering-2026/ 301
+/posts/rust-programming-complete-guide-2026 /posts/llm-backend-engineering-2026/ 301
