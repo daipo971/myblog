@@ -150,5 +150,5 @@ showtoc: true
 - [AI視頻生成工具對比 2026：可靈、即夢、Veo、Runway、Pika怎麼選](/posts/ai-video-generation-comparison-2026/)
 - [免費AI視頻生成工具推薦 2026：可靈、即夢、海螺等5款對比](/posts/free-ai-video-generators-2026/)
 - [AI 做短視頻全流程：腳本、配音、數字人、字幕和封面](/posts/ai-short-video-creation-2026/)
-- [MiniMax 模型檔案：M3.1 Flash 規格、價格、許可證、幻覺率與國內用法](/posts/minimax-guide/)
+- [MiniMax M4 發布：2.74 萬億參數登陸國產芯片](/posts/minimax-m4-launch/)
 - 更多「中國與開源模型」文章：[/categories/中國與開源模型/](/categories/中国与开源模型/)

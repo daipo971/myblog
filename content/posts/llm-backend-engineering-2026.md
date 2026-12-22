@@ -864,6 +864,5 @@ Token 账要按"一次请求多少钱"来算，而不是按"一个月多少钱"�
 ## 相关阅读
 
 - [实战：我用 AI + GitHub Actions 做了个全球疫情信息聚合站，开源、零成本](/posts/2026-10-07-plague-aggregator/)
-- [Rust 指令编程实战：从新手到精通的完整路线图](/posts/rust-programming-complete-guide-2026/)
 - [高并发系统设计实战：从单体到微服务的亿级流量架构演变](/posts/high-concurrency-system-design-2026/)
 - 更多「建站与副业」文章：[/categories/建站与副业/](/categories/建站与副业/)

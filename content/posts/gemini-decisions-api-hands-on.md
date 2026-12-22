@@ -150,6 +150,6 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/decisions" \
 
 - [AI Agent 完全指南](/posts/ai-agent-complete-guide-2026/)：Decisions API 最典型的落点就是 Agent 的路由与工具选择。
 - [免费 AI API 完整清单](/posts/free-ai-api-guide/)：免费层能白嫖的 API 盘点，Decisions 免费层每天 1 万次请求。
-- [Gemini 在聊天里生成和编辑文件](/posts/gemini-edit-files-in-chat/)：同一个 Gemini 家族的另一面，在聊天里直接改文件。
+- [Gemini 完全指南](/posts/gemini-guide/)：同一个 Gemini 家族的另一面，版本、会员与聊天里改文件等功能一览。
 - [Qwen4-Max 正式上线：2.4 万亿参数按量计费，$1.50/$4.50——但旗舰本身不开源](/posts/qwen4-max-launch/)：同日发布的另一家旗舰 API，价格口径对照。
 - 更多 AI 工具实测见 [AI工具实测](/categories/ai工具实测/)。

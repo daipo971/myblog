@@ -128,7 +128,7 @@ DeepSeek 近期的主力版本（包括 V4.1-Flash）在 Hugging Face 和魔搭�
 
 - 只想要一个免费、国内直连、中文好的助手：DeepSeek 或 [Kimi](/posts/kimi-guide/) 二选一，两个都装也可以。
 - 主要处理超长文档：DeepSeek 新版和 Kimi 都支持长上下文，可以同一份文件两边各问一次。
-- 需要语音、视频等多模态能力：看看 [MiniMax](/posts/minimax-guide/) 和 [阶跃 Step](/posts/stepfun-step-guide/)。
+- 需要语音、视频等多模态能力：看看 [MiniMax M4](/posts/minimax-m4-launch/) 和 [阶跃 Step](/posts/stepfun-step-guide/)。
 - 写代码为主：DeepSeek 可以当便宜的主力，复杂的多文件重构再考虑 Claude 等付费工具，对比见 [AI 编程工具横评](/posts/ai-coding-tools-comparison-2026/)。
 
 ## 常见问题
@@ -155,7 +155,7 @@ DeepSeek 近期的主力版本（包括 V4.1-Flash）在 Hugging Face 和魔搭�
 ## 相关阅读
 
 - [中国与开源模型](/categories/中国与开源模型/)：本支柱全部文章
-- [Kimi 模型档案](/posts/kimi-guide/) · [MiniMax 模型档案](/posts/minimax-guide/) · [阶跃 Step 模型档案](/posts/stepfun-step-guide/)
+- [Kimi 模型档案](/posts/kimi-guide/) · [MiniMax M4 发布](/posts/minimax-m4-launch/) · [阶跃 Step 模型档案](/posts/stepfun-step-guide/)
 - [Claude 入门指南](/posts/claude-guide/)
 - [2026 年免费 AI 工具盘点](/posts/free-ai-tools-2026/)
 

@@ -140,6 +140,6 @@ Flash 是轻量多模态版，价格约旗舰十分之一，适合成本敏感�
 - [中国与开源模型](/categories/中国与开源模型/)：本支柱中心页，按模型整理全部文章。
 - [通义千问 Qwen 模型档案](/posts/qwen-guide/)：另一家国产大模型家族的版本、价格与许可证。
 - [Kimi 模型档案](/posts/kimi-guide/)：Kimi K3 到 K3.1 Pro 全版本、价格与开源进度。
-- [MiniMax 模型档案](/posts/minimax-guide/)：M3.1 Flash 规格、价格、许可证与国内用法。
+- [MiniMax M4 发布](/posts/minimax-m4-launch/)：2.74 万亿参数旗舰的规格、价格与权重状态。
 - [DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/)：最常用的国产模型，从注册到 API 一篇讲完。
 - [GLM-Legal：法律 agent 模型解读](/posts/2026-10-13-glm-legal/)：GLM 家族的法律垂直模型。

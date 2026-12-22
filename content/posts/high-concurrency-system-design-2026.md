@@ -929,7 +929,6 @@ class AsyncOptimizer:
 
 ## 相关阅读
 
-- [Rust 指令编程实战：从新手到精通的完整路线图](/posts/rust-programming-complete-guide-2026/)
 - [LLM 应用后端开发实战：构建生产级 AI 应用的工程实践](/posts/llm-backend-engineering-2026/)
 - [2026年AI内容营销策略：从内容创作到流量转化的完整指南](/posts/ai-content-strategy-2026/)
 - 更多「建站与副业」文章：[/categories/建站与副业/](/categories/建站与副业/)

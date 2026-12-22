@@ -107,7 +107,7 @@ showtoc: true
 
 - 长周期 Agent、编程智能体，想要性价比：Step 5（卖点是任务成本效率，AA 数据支撑；综合智能未登顶）。
 - 要最强综合效果：[Kimi K3.1 Pro](/posts/kimi-guide/)（AA 47 分，任务成本比 Step 5 高约三成，BlockBeats 口径）。
-- 要最低价格：[MiniMax M3.1 Flash](/posts/minimax-guide/) 或 DeepSeek V4.1 Flash。
+- 要最低价格：[MiniMax M4](/posts/minimax-m4-launch/) 或 DeepSeek V4.1 Flash。
 - 办公文档处理：Step 5 的 GDP.pdf 只有 17.8%，现有数据不支持优先选它。
 
 ## 常见问题

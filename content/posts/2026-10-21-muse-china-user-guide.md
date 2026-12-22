@@ -191,7 +191,7 @@ Muse 的正确打开方式不是「聊天」，是「派活」。下面按生活
 
 #### 1. Cue 注册 Muse
 
-Manus 新品 Cue 自带独立电话/邮箱/钱包，用 Cue 的身份体系可以直接注册 Muse。具体步骤见昨天的[《Manus 新品 Cue 解析》](/posts/2026-10-14-manus-cue/)，里面有邀请码 MEETCUE 和 cue.im 下载方式。这是目前最顺的一条路。
+Manus 新品 Cue 自带独立电话/邮箱/钱包，用 Cue 的身份体系可以直接注册 Muse。邀请码是 MEETCUE，下载入口在 cue.im。这是目前最顺的一条路。
 
 #### 2. 火狐浏览器自带美国 VPN 注册
 

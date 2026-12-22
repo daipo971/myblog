@@ -100,8 +100,8 @@ Qwen 和 ChatGPT、Claude 最大的区别是开放程度：同一代里既有旗
 
 ## 和其他国产模型怎么选
 
-- 要旗舰效果、长文档、Agent 编程：Qwen3.8-Max 与 [Kimi K3.1 Pro](/posts/kimi-guide/)、[MiniMax M3.1](/posts/minimax-guide/) 同档竞争，Qwen 的优势是开放权重与阿里云生态，劣势是版本多、容易选错。
-- 要便宜高频调用：看 [MiniMax M3.1 Flash](/posts/minimax-guide/) 或 [DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/) 里的 Flash 类版本。
+- 要旗舰效果、长文档、Agent 编程：Qwen3.8-Max 与 [Kimi K3.1 Pro](/posts/kimi-guide/)、[MiniMax M4](/posts/minimax-m4-launch/) 同档竞争，Qwen 的优势是开放权重与阿里云生态，劣势是版本多、容易选错。
+- 要便宜高频调用：看 [MiniMax M4](/posts/minimax-m4-launch/) 或 [DeepSeek 完全指南](/posts/deepseek-complete-guide-2026/) 里的 Flash 类版本。
 - 要本地部署、二次开发：Qwen3.8-27B 的 Apache 2.0 是目前最省心的选择之一；想试更新的架构再看 [阶跃 Step 5](/posts/stepfun-step-guide/)。
 - 更多中国与开源模型：[/categories/中国与开源模型/](/categories/中国与开源模型/)
 
