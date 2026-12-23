@@ -26,6 +26,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 - [Kimi K3.1 Pro 发布：跑分与开源时间表](/posts/2026-10-24-kimi-k3-1-pro-launch/)
 - [Kimi K3.1 Pro 普通人上手指南](/posts/kimi-guide/)
 - [Kimi K3.1 Pro 权重开源了：本地部署完整教学](/posts/kimi-k3-1-pro-local-deploy/)：权重与授权已公开，8 卡集群 vLLM 部署步骤与硬件账）
+- Kimi K3.2 Flash 已发布（2026-12-23 核对官方文档）：月之暗面 12 月 22 日首款 Flash 模型，100 万 token 上下文、原生图片与视频输入，官方称在 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App 陆续上线；但 API 与开源权重未来几周才开放，官方文档明写 `kimi-k3.2-flash` 暂未上线 API 开放平台——公布价输入 ¥2.00、输出 ¥8.00、缓存命中 ¥0.04／百万 token（官方说明，2026-12-23 核对）现在还不是能直接调用的账单。官方自列局限：易过度解释、max 档易过度思考、偶尔越界探索文件，日常建议用 low／medium／high 档；本站未实测。选型先看 [Kimi 模型档案](/posts/kimi-guide/) 与 [中国大模型 API 价格表](/posts/china-llm-api-pricing/)。来源：[Kimi 官方文档](https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart)、[Kimi 定价页](https://platform.kimi.com/docs/pricing/chat)。
 
 **MiniMax**
 - [MiniMax M4 发布：2.74 万亿参数登陆国产芯片](/posts/minimax-m4-launch/)
@@ -76,7 +77,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 
 ## 相关支柱
 
-- 国行 iPhone 的 Apple Intelligence、OpenAI / Anthropic / Google / Meta 等海外闭源模型的动态，见 [AI前沿动态](/categories/ai前沿动态/)。
+- 国行 iPhone 的 Apple Intelligence、OpenAI / Anthropic / Google / Meta 等海外闭源模型的动态，见 [AI工具实测](/categories/ai工具实测/)。
 
 ## 行业观察
 
