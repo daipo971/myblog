@@ -20,6 +20,7 @@ description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评�
 - [上下文窗口是什么？AI聊久了为什么忘事](/posts/context-window/)：窗口是AI眼前的桌面——为什么聊久了忘事、窗口大不等于记得牢，附五条防忘方法
 - [Token是什么？为什么账单和字数对不上](/posts/what-is-token/)：token怎么切分、四类token怎么计费、账单对不上先查哪四处，附可复算示例账
 - [RAG是什么？让AI先查你的资料再回答](/posts/what-is-rag/)：先检索你的资料再回答——和上传文件、微调的区别，附最小检索演示看新旧版本混放怎么答错
+-  [AI读论文怎么读？先核引用再写综述](/posts/ai-paper-reading/)：五步流程加四栏提取模板，先核引用再拼综述，附公开论文可复算案例与版本坑
 
 ## 省钱：免费工具与订阅组合
 
