@@ -57,6 +57,7 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 
 **腾讯混元**
 - [腾讯混元 Hy4 正式版发布：首次带视觉，还能操作电脑](/posts/hunyuan-hy4-launch/)
+- Hy4.1 flash 已发布并开源权重（2026-12-25 核对官方模型卡）：腾讯混元 12 月 24 日发布，220B 总参数（含 64B Engram 参数）、每 token 激活约 12B、100 万 token 上下文，支持文本与图片输入；官方称日常办公、前端编程与电脑操作提升，OSWorld 2.1 任务成功率 74.9%（官方自报、无独立实测，本站未实测），跨应用协作与精细化专业任务仍是官方自列短板。价格维持 Hy4 flash：输入 ¥0.5、输出 ¥2、缓存命中 ¥0.02／百万 token（媒体转述腾讯定价，2026-12-24）；已接入 WorkBuddy（限免至 2027 年 1 月 31 日）、元宝、ima 等产品，API 同步上线腾讯云 TokenHub 等平台。权重已上 Hugging Face、ModelScope 与 AtomGit，许可证为 Tencent Hy License，不是 Apache 2.0 或 MIT；官方 vLLM／SGLang 部署示例中 INT4 版仍用 8 卡张量并行，普通电脑本地跑不现实，普通人先用 WorkBuddy 或 API。选型先看 [Hy4 Flash 权重开源](/posts/hy4-flash-open-weights/) 与 [中国大模型 API 价格表](/posts/china-llm-api-pricing/)。来源：[腾讯官方模型卡](https://huggingface.co/tencent/Hy4.1-flash)、[IT之家 12 月 24 日报道](https://www.ithome.com/1/046/799.htm)。
 
 **豆包**
 - [豆包大模型檔案](/posts/doubao-guide/)：從 1.8 到 Seed 2.1 全版本、價格、許可證與國內用法，先看這頁
