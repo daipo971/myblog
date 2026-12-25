@@ -51,6 +51,7 @@ description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评�
 - [ChatGPT dot 开放 Plus：怎么用、国内能用吗](/posts/chatgpt-dots-plus-rollout/)：常驻智能体从 Pro 下放到 Plus，代结账、Slack 与车载入口、活动视图全解析，附国内用户门槛
 - [Gemini Minis 国内能用吗？先过三道门](/posts/gemini-minis-launch/)：Google 12 月 9 日把 Gemini 智能体推进 Workspace，团队版 Minis 有独立账号与邮箱；国内卡存量分批、套餐、地区三道门，附自查步骤
 - [Gemini Agent 国内能用吗？先分清个人版](/posts/gemini-agent-china-guide/)：个人版 12 月 14 日免费上线但首发仅美、加、澳、韩，国内暂无官方开通路径；与 Minis 企业版、Helium 换模型的区别和自查清单
+- [Muse Network怎么用？双AI先过好友关](/posts/muse-network-guide/)：两个人的 Muse 直接对话协调排期与计划，邀请只限 Facebook 好友或 Instagram 互关，分享规则逐联系人设置，附本站双 AI 连通三天实测与没测项
 - [Telegram 新闻流来了：Dictator 语音助理发布](/posts/telegram-dictator-news-feed/)：杜罗夫迪拜发布会全拆解，新闻流、Mac 语音助理、免费 Serverless 云与提速，附发布会视频与国内门槛
 - [Gemini Decisions API 实测：判题不生成文字，一次问 6 道题只花 448 个 token](/posts/gemini-decisions-api-hands-on/)：真实 Key 实测，是非、单选、打分全对，答不出的题不拒答只给低置信度，打分是 0–4 加权平均
 - [抖音官方 CLI 实测：让 AI 直接操作你的抖音账号](/posts/douyin-open-cli-guide/)
