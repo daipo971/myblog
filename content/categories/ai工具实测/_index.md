@@ -90,6 +90,7 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 - [年终总结怎么写？用 AI 5 步从流水账到述职汇报](/posts/ai-year-end-summary/)：先把全年周报拼成素材库，再按成果线逐条写背景、做法、结果，附三个可复制提示词和述职追问预判
 - [公司文件不敢传AI？免费本地办公套件LynxOffice](/posts/lynxoffice-guide/)
 - [Keynote能让AI直接改吗？WorkBuddy已接入](/posts/workbuddy-iwork-guide/)：腾讯WorkBuddy经苹果MCP直改Keynote/Pages/Numbers原文件，四条开通门槛与不能做的事逐项核对，附与Canva Cora的分工对比
+- [年假剩3.5天怎么拼？AI算出6天连休](/posts/ai-annual-leave-calendar-guide/)：2027年元旦1月1日至3日放假，年假从12月28日下午请起拼出6个整天连休，附可复制的AI提示词与半天假、清零、审批避坑清单
 
 ## 工具新品
 
