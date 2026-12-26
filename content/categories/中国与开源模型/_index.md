@@ -62,6 +62,9 @@ description: "DeepSeek、Kimi、MiniMax、阶跃 Step、智谱 GLM、可灵等�
 **豆包**
 - [豆包大模型檔案](/posts/doubao-guide/)：從 1.8 到 Seed 2.1 全版本、價格、許可證與國內用法，先看這頁
 
+**蚂蚁 Ling（inclusionAI）**
+- Ling-3.3-flash 已开源权重（2026-12-26 核对官方模型卡）：蚂蚁 inclusionAI 12 月 25 日发布，560B 总参数、每 token 激活 25B、100 万 token 上下文，支持文本、图片与视频输入，权重采用 MIT 许可证（官方说明）。Artificial Analysis Intelligence Index v5.1.1 得分 41、较 Ling-3.2-flash 的 30 分高 11 分（官方模型卡口径，本站未实测、无独立复现）；官方 SGLang／vLLM 示例为 8×141GB 级 GPU（H200／B200）张量并行，普通电脑本地跑不现实。官方模型卡未公布托管 API 价格，普通人暂无一键可用入口（第三方网关未核实）。与同周 Hy4.1 flash 对比，Ling 的 MIT 许可证更宽松（Hy4.1 为 Tencent Hy License），但参数与硬件门槛更高。选型先看 [中国大模型 API 价格表](/posts/china-llm-api-pricing/)。来源：[inclusionAI 官方模型卡](https://huggingface.co/inclusionAI/Ling-3.3-flash)。
+
 **视频模型：可灵、Seedance**
 - [可灵 AI 模型档案](/posts/kling-guide/)：从 1.0 到 4.0 全版本、价格、许可证与国内外用法，先看这页
 - [可灵 Kling 4.0 上手指南](/posts/2026-10-18-kling-4-guide/)
