@@ -9,6 +9,7 @@ description: "ChatGPT、Claude、Cursor、Midjourney 等 AI 工具的实测评�
 
 - [普通人学AI从哪开始？一条能走完的路线图](/posts/ai-beginner-roadmap/)：选一个主力工具，四周把提问、办公、查证、习惯依次练顺的入门路线。
 - [2026年AI工具盘点：智能体开始干活](/posts/ai-tools-year-in-review/)：智能体干活、语音视频降门槛、国产价格战与 Apple 千问三条主线，只用本站核实事实，标清国内门槛与明年看点
+-  [Google 70条AI技巧，哪些真能用？](/posts/google-ai-tips-prompts-guide/)：官方70条精选十几条，中文提示词可直接抄，逐条标账号/地区/订阅门槛，用不上的明说
 - [ChatGPT vs Claude vs Cursor 深度对比](/posts/chatgpt-vs-claude-vs-cursor-guide/)：三个最常用工具怎么选、怎么搭配。
 - [ChatGPT 完全指南：版本、会员、功能一览](/posts/chatgpt-guide/)：现在是哪个模型、免费版够不够用、Plus 与 Pro 三档怎么选。
 - [Gemini 完全指南：版本、会员、功能一览](/posts/gemini-guide/)：Gemini 4 三模型分工、订阅五档与 API 价格，附 12 月涨价提醒。
@@ -120,3 +121,4 @@ GitHub 上真正值得自己动手装的开源 AI 项目：不收只发新闻的
 - [OpenAI 解散机器人团队：通用模型接手](/posts/openai-disbands-robotics-team/)：独立机器人团队解散，通用模型直接开机器人
 
 下面是本分类全部文章，按发布时间倒序排列。
+ [Google 
