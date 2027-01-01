@@ -48,6 +48,7 @@ description: "国内用户开通和使用海外 AI 服务的完整指南：美�
 - [BIS 新规 11 月 19 日生效：新加坡等五国先进芯片须持证](/posts/bis-remote-access-advanced-chips-rule/)：全球数据中心向 D:5 集团企业提供超 1200 万 TPP 算力须许可，新加坡政府称已与美方谈妥推进可信准入
 - [八大巨头联署后量子迁移，Chrome 定下证书期限](/posts/nist-post-quantum-migration-push/)
 - [用 Antigravity 会封谷歌账号吗？谷歌新规说清了](/posts/google-antigravity-terms-update/)
+- **Google 生成式 AI 禁用政策 2027 年 1 月 5 日更新**（官方说明，2027-01-01 核对）：新版把「误报生成内容来源」单独列为禁止行为，不再限定「声称纯人工创作且意图欺骗」；违规时 Google 可拦截或修改输入输出，并限制、暂停或停止访问。把 Gemini 生成内容冒充纯人工创作发布的，先改标注。官方预览：[Generative AI Prohibited Use Policy](https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-IN)
 
 ## 常见故障
 
